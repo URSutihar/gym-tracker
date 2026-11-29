@@ -672,6 +672,23 @@
       "fat_g": 7.6,
       "fiber_g": 0,
       "notes": "Product identity confirmed2026-11-23; nutrition provisional from MyNetDiary245ml entry196kcal,P6,C26,F7.6,sodium120mg. https://www.mynetdiary.com/food/calories-in-milk-drink-by-want-want-ml-39900183-0.html . Market variants differ; verify package label when available. Not milk pudding."
+    },
+    {
+      "name": "Red Bull Classic (250ml can)",
+      "aliases": [
+        "red bull",
+        "redbull",
+        "classic redbull",
+        "red bull classic"
+      ],
+      "serving": "250ml can",
+      "calories": 112,
+      "protein_g": 0.0,
+      "carbs_g": 27.5,
+      "fat_g": 0.0,
+      "fiber_g": 0.0,
+      "confirmed": "2026-11-29",
+      "notes": "All carbs are sugar. Also ~2ug vitamin B12 and ~100mg sodium per can."
     }
   ]
 }
