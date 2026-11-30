@@ -1,0 +1,190 @@
+{
+  "date": "2026-11-30",
+  "notes": "Scale10:57,weight71.5kg,body water mass41kg,FFM58.1kg;vsNov29 weight+0.3kg,fatmass+0.2kg,muscle+0.1kg,SMMunchanged,water percentage-0.2points. Activity12flights,all rings closed. No breakfast or structured workout supplied. User confirms ate all pictured dinner dishes. Photo portion estimates:cooked white rice250g,chilli fried chicken180g edible including coating/oil,pork with peppers150g including vegetables/oil,and four dumplings about120g with sauce. Dumpling count and all dinner weights estimated from image. Oreo cheese pancake assumed one small filled pancake consistent with earlier snacks. Yogurt205g carton:label217kcal,P6.4,C29.7,F8,fiber0,sodium78mg,sugar24.6g,satfat4.9g;brand/flavour not confirmed. Lunch roasted chicken rice estimated from seasonedrice250g,roasted skin-on chicken120g cooked edible,and soup/cucumber/chilli. Food uncertainty roughly +/-350kcal,mainly dinner portions and oil;micros estimated except yogurt sodium. Prior-day cream cheese pancake recorded onNov29 only.",
+  "body_metrics": {
+    "weight_kg": 71.5,
+    "bmi": 22.8,
+    "body_fat_pct": 18.8,
+    "fat_mass_kg": 13.4,
+    "muscle_mass_kg": 55.0,
+    "skeletal_muscle_mass_kg": 30.0,
+    "body_water_pct": 57.5,
+    "bone_mineral_kg": 3.1,
+    "protein_mass_kg": 13.3,
+    "bmr_kcal": 1625.0,
+    "visceral_fat": 7,
+    "body_age": 20,
+    "waist_hip_ratio": 0.8
+  },
+  "sleep": {
+    "total_sleep_minutes": 440,
+    "notes": "7h20m onNov30. Single block approximately02:40-10:00;no awake segments visible. Screenshot seven-day average5h46m is device-only and may omit manually added sleep."
+  },
+  "activity": {
+    "move_calories": 792.0,
+    "exercise_minutes": 52,
+    "stand_hours": 13,
+    "steps": 15413,
+    "distance_km": 10.11
+  },
+  "meals": [
+    {
+      "meal_type": "lunch",
+      "description": "Roasted chicken rice with soup",
+      "calories": 765.0,
+      "protein_g": 40.0,
+      "carbs_g": 85.0,
+      "fat_g": 29.4,
+      "fiber_g": 1.5,
+      "is_estimated": true,
+      "foods": [
+        {
+          "food_name": "Seasoned chicken rice",
+          "quantity": 250.0,
+          "unit": "g cooked assumed",
+          "calories": 450.0,
+          "protein_g": 7.0,
+          "carbs_g": 80.0,
+          "fat_g": 11.3,
+          "fiber_g": 1.0
+        },
+        {
+          "food_name": "Roasted chicken with skin",
+          "quantity": 120.0,
+          "unit": "g cooked edible assumed",
+          "calories": 280.0,
+          "protein_g": 31.0,
+          "carbs_g": 0.0,
+          "fat_g": 17.3,
+          "fiber_g": 0.0
+        },
+        {
+          "food_name": "Soup,cucumber and chilli sauce",
+          "quantity": 1.0,
+          "unit": "serving assumed",
+          "calories": 35.0,
+          "protein_g": 2.0,
+          "carbs_g": 5.0,
+          "fat_g": 0.8,
+          "fiber_g": 0.5
+        }
+      ]
+    },
+    {
+      "meal_type": "snacks",
+      "description": "Oreo cheese pancake;one small filled piece assumed",
+      "calories": 250.0,
+      "protein_g": 4.0,
+      "carbs_g": 34.0,
+      "fat_g": 11.0,
+      "fiber_g": 1.0,
+      "is_estimated": true,
+      "foods": [
+        {
+          "food_name": "Oreo cheese pancake",
+          "quantity": 1.0,
+          "unit": "small filled piece assumed",
+          "calories": 250.0,
+          "protein_g": 4.0,
+          "carbs_g": 34.0,
+          "fat_g": 11.0,
+          "fiber_g": 1.0
+        }
+      ]
+    },
+    {
+      "meal_type": "snacks",
+      "description": "Yogurt205g carton;nutrition label",
+      "calories": 217.0,
+      "protein_g": 6.4,
+      "carbs_g": 29.7,
+      "fat_g": 8.0,
+      "fiber_g": 0.0,
+      "is_estimated": false,
+      "foods": [
+        {
+          "food_name": "Greek-style yogurt carton",
+          "quantity": 205.0,
+          "unit": "g;one labelled serving",
+          "calories": 217.0,
+          "protein_g": 6.4,
+          "carbs_g": 29.7,
+          "fat_g": 8.0,
+          "fiber_g": 0.0
+        }
+      ]
+    },
+    {
+      "meal_type": "dinner",
+      "description": "Full pictured Chinese meal:rice,chilli chicken,pork with peppers,dumplings",
+      "calories": 1420.0,
+      "protein_g": 65.0,
+      "carbs_g": 139.3,
+      "fat_g": 65.8,
+      "fiber_g": 4.8,
+      "is_estimated": true,
+      "foods": [
+        {
+          "food_name": "White rice",
+          "quantity": 250.0,
+          "unit": "g cooked assumed",
+          "calories": 325.0,
+          "protein_g": 6.0,
+          "carbs_g": 71.3,
+          "fat_g": 0.8,
+          "fiber_g": 0.8
+        },
+        {
+          "food_name": "Chilli fried chicken with coating and oil",
+          "quantity": 180.0,
+          "unit": "g edible assumed;dried chillies excluded",
+          "calories": 520.0,
+          "protein_g": 30.0,
+          "carbs_g": 28.0,
+          "fat_g": 32.0,
+          "fiber_g": 1.0
+        },
+        {
+          "food_name": "Pork with peppers and chilli",
+          "quantity": 150.0,
+          "unit": "g dish assumed;includes oil",
+          "calories": 315.0,
+          "protein_g": 19.0,
+          "carbs_g": 10.0,
+          "fat_g": 22.0,
+          "fiber_g": 1.5
+        },
+        {
+          "food_name": "Dumplings with garlic soy sauce",
+          "quantity": 4.0,
+          "unit": "pieces assumed;about120g plus sauce",
+          "calories": 260.0,
+          "protein_g": 10.0,
+          "carbs_g": 30.0,
+          "fat_g": 11.0,
+          "fiber_g": 1.5
+        }
+      ]
+    }
+  ],
+  "micros": {
+    "calcium_mg": 480.0,
+    "iron_mg": 10.0,
+    "zinc_mg": 11.0,
+    "b12_ug": 2.5,
+    "potassium_mg": 2100.0,
+    "sodium_mg": 3800.0,
+    "vitamin_c_mg": 45.0,
+    "vitamin_d_ug": 1.0,
+    "omega3_g": 0.5,
+    "magnesium_mg": 210.0,
+    "vitamin_k_ug": 35.0,
+    "vitamin_e_mg": 8.0,
+    "vitamin_a_ug": 280.0,
+    "folate_ug": 180.0,
+    "selenium_ug": 120.0,
+    "epa_dha_mg": 50.0,
+    "choline_mg": 380.0,
+    "iodine_ug": 75.0
+  }
+}

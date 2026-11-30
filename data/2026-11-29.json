@@ -1,6 +1,6 @@
 {
   "date": "2026-11-29",
-  "notes": "Weight 71.2 kg (-0.4 vs Nov 27), scanned 14:20 — lowest single reading in the log (previous low 71.3 on Aug 9 and Nov 9). Body fat 18.6%, fat mass 13.2, SMM 30.0, muscle mass 54.9, body water 57.7%, visceral 7, waist-hip 0.8. Reflects Nov 28 (scan-timing rule): 1,490 kcal with 16,300 steps, a large deficit day. One reading; trend weight is the number to judge by. Sleep 3h51m, a single daytime block ~8:10 AM-12:15 PM; Apple's 7-day average is 6h06m. Biggest activity day in weeks: 19,466 steps, 12.88 km, 70 flights, 962 move kcal, 17 stand hours. Intake low at ~1,574 kcal and protein only ~59 g, the lowest in the recent run, because breakfast was cheesecake + Snickers + Red Bull and dinner was a sides-heavy economy-rice plate. Fiber ~6 g and potassium ~1,000 mg are both very low. Dinner sides (mapo tofu, smoked duck, chilli pork) are estimated as one standard economy-rice scoop each.",
+  "notes": "Weight 71.2 kg (-0.4 vs Nov 27), scanned 14:20 — lowest single reading in the log (previous low 71.3 on Aug 9 and Nov 9). Body fat 18.6%, fat mass 13.2, SMM 30.0, muscle mass 54.9, body water 57.7%, visceral 7, waist-hip 0.8. Reflects Nov 28 (scan-timing rule): 1,490 kcal with 16,300 steps, a large deficit day. One reading; trend weight is the number to judge by. Sleep 3h51m, a single daytime block ~8:10 AM-12:15 PM; Apple's 7-day average is 6h06m. Biggest activity day in weeks: 19,466 steps, 12.88 km, 70 flights, 962 move kcal, 17 stand hours. Corrected Dec1 to include one missed small cream cheese pancake (estimated210kcal,P4g,C27g,F9.5g,fiber0.5g). Revised intake1784kcal,protein63.4g,fiber6.8g. Pancake size assumed consistent with previous small filled pancakes;micros increment estimated. Dinner sides (mapo tofu, smoked duck, chilli pork) are estimated as one standard economy-rice scoop each.",
   "body_metrics": {
     "weight_kg": 71.2,
     "bmi": 22.7,
@@ -131,26 +131,48 @@
           "fiber_g": 0.2
         }
       ]
+    },
+    {
+      "meal_type": "snacks",
+      "description": "Missed cream cheese pancake;one small filled pancake assumed",
+      "calories": 210.0,
+      "protein_g": 4.0,
+      "carbs_g": 27.0,
+      "fat_g": 9.5,
+      "fiber_g": 0.5,
+      "is_estimated": true,
+      "foods": [
+        {
+          "food_name": "Cream cheese pancake",
+          "quantity": 1.0,
+          "unit": "small filled piece assumed",
+          "calories": 210.0,
+          "protein_g": 4.0,
+          "carbs_g": 27.0,
+          "fat_g": 9.5,
+          "fiber_g": 0.5
+        }
+      ]
     }
   ],
   "micros": {
-    "calcium_mg": 235.0,
-    "iron_mg": 6.1,
-    "zinc_mg": 7.0,
-    "b12_ug": 3.1,
-    "potassium_mg": 1010.0,
-    "sodium_mg": 2645.0,
+    "calcium_mg": 295.0,
+    "iron_mg": 6.8,
+    "zinc_mg": 7.4,
+    "b12_ug": 3.25,
+    "potassium_mg": 1100.0,
+    "sodium_mg": 2825.0,
     "vitamin_c_mg": 20.0,
     "vitamin_d_ug": 0.4,
     "omega3_g": 0.2,
-    "magnesium_mg": 120.0,
+    "magnesium_mg": 130.0,
     "vitamin_k_ug": 15.0,
-    "vitamin_e_mg": 2.5,
-    "vitamin_a_ug": 160.0,
-    "folate_ug": 45.0,
-    "selenium_ug": 58.0,
+    "vitamin_e_mg": 2.8,
+    "vitamin_a_ug": 225.0,
+    "folate_ug": 65.0,
+    "selenium_ug": 64.0,
     "epa_dha_mg": 20.0,
-    "choline_mg": 165.0,
-    "iodine_ug": 15.0
+    "choline_mg": 185.0,
+    "iodine_ug": 23.0
   }
 }
