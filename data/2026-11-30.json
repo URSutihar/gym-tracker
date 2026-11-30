@@ -1,6 +1,8 @@
 {
   "date": "2026-11-30",
-  "notes": "Scale10:57,weight71.5kg,body water mass41kg,FFM58.1kg;vsNov29 weight+0.3kg,fatmass+0.2kg,muscle+0.1kg,SMMunchanged,water percentage-0.2points. Activity12flights,all rings closed. No breakfast or structured workout supplied. User confirms ate all pictured dinner dishes. Photo portion estimates:cooked white rice250g,chilli fried chicken180g edible including coating/oil,pork with peppers150g including vegetables/oil,and four dumplings about120g with sauce. Dumpling count and all dinner weights estimated from image. Oreo cheese pancake assumed one small filled pancake consistent with earlier snacks. Yogurt205g carton:label217kcal,P6.4,C29.7,F8,fiber0,sodium78mg,sugar24.6g,satfat4.9g;brand/flavour not confirmed. Lunch roasted chicken rice estimated from seasonedrice250g,roasted skin-on chicken120g cooked edible,and soup/cucumber/chilli. Food uncertainty roughly +/-350kcal,mainly dinner portions and oil;micros estimated except yogurt sodium. Prior-day cream cheese pancake recorded onNov29 only.",
+  "notes": "Scale10:57,weight71.5kg,body water mass41kg,FFM58.1kg;vsNov29 weight+0.3kg,fatmass+0.2kg,muscle+0.1kg,SMMunchanged,water percentage-0.2points. Activity12flights,all rings closed. No breakfast supplied. Added omitted training:45min gym RPE7 and60min Muay Thai sparring;105min total. Watch activity retained independently,no estimated exercise calories added. User confirms ate all pictured dinner dishes. Photo portion estimates:cooked white rice250g,chilli fried chicken180g edible including coating/oil,pork with peppers150g including vegetables/oil,and four dumplings about120g with sauce. Dumpling count and all dinner weights estimated from image. Oreo cheese pancake assumed one small filled pancake consistent with earlier snacks. Yogurt205g carton:label217kcal,P6.4,C29.7,F8,fiber0,sodium78mg,sugar24.6g,satfat4.9g;brand/flavour not confirmed. Lunch roasted chicken rice estimated from seasonedrice250g,roasted skin-on chicken120g cooked edible,and soup/cucumber/chilli. Food uncertainty roughly +/-350kcal,mainly dinner portions and oil;micros estimated except yogurt sodium. Prior-day cream cheese pancake recorded onNov29 only.",
+  "overall_rpe": 7.0,
+  "gym_minutes": 45,
   "body_metrics": {
     "weight_kg": 71.5,
     "bmi": 22.8,
@@ -26,6 +28,148 @@
     "stand_hours": 13,
     "steps": 15413,
     "distance_km": 10.11
+  },
+  "workout": {
+    "duration_minutes": 105,
+    "notes": "Gym45min,RPE7 as supplied;Muay Thai sparring60min,no separate sparring RPE supplied. Incline press Smith machine40kg x8 for2sets,loads exactly supplied,no bar added. Cable Crossover entries in order:middle chest18x12,25x12;lower chest18x12,25x8;low-to-high11x12,14x12. Tricep Extension is overhead cable18x12,25x12,32x6. Cable weights recorded as supplied,not doubled. Watch52exercise minutes retained separately;no extra calorie burn added.",
+    "exercises": [
+      {
+        "type": "lifting",
+        "name": "Incline Bench Press",
+        "muscle_group": "chest",
+        "equipment": "smith_machine",
+        "pain_flag": false,
+        "sets": [
+          {
+            "set": 1,
+            "weight_kg": 40.0,
+            "reps": 8
+          },
+          {
+            "set": 2,
+            "weight_kg": 40.0,
+            "reps": 8
+          }
+        ]
+      },
+      {
+        "type": "lifting",
+        "name": "Tricep Pushdown",
+        "muscle_group": "triceps",
+        "equipment": "cable",
+        "pain_flag": false,
+        "sets": [
+          {
+            "set": 1,
+            "weight_kg": 21.0,
+            "reps": 12
+          },
+          {
+            "set": 2,
+            "weight_kg": 32.0,
+            "reps": 12
+          },
+          {
+            "set": 3,
+            "weight_kg": 36.0,
+            "reps": 12
+          }
+        ]
+      },
+      {
+        "type": "lifting",
+        "name": "Cable Crossover",
+        "muscle_group": "chest",
+        "equipment": "cable",
+        "pain_flag": false,
+        "sets": [
+          {
+            "set": 1,
+            "weight_kg": 18.0,
+            "reps": 12
+          },
+          {
+            "set": 2,
+            "weight_kg": 25.0,
+            "reps": 12
+          }
+        ]
+      },
+      {
+        "type": "lifting",
+        "name": "Cable Crossover",
+        "muscle_group": "chest",
+        "equipment": "cable",
+        "pain_flag": false,
+        "sets": [
+          {
+            "set": 1,
+            "weight_kg": 18.0,
+            "reps": 12
+          },
+          {
+            "set": 2,
+            "weight_kg": 25.0,
+            "reps": 8
+          }
+        ]
+      },
+      {
+        "type": "lifting",
+        "name": "Cable Crossover",
+        "muscle_group": "chest",
+        "equipment": "cable",
+        "pain_flag": false,
+        "sets": [
+          {
+            "set": 1,
+            "weight_kg": 11.0,
+            "reps": 12
+          },
+          {
+            "set": 2,
+            "weight_kg": 14.0,
+            "reps": 12
+          }
+        ]
+      },
+      {
+        "type": "lifting",
+        "name": "Tricep Extension",
+        "muscle_group": "triceps",
+        "equipment": "cable",
+        "pain_flag": false,
+        "sets": [
+          {
+            "set": 1,
+            "weight_kg": 18.0,
+            "reps": 12
+          },
+          {
+            "set": 2,
+            "weight_kg": 25.0,
+            "reps": 12
+          },
+          {
+            "set": 3,
+            "weight_kg": 32.0,
+            "reps": 6
+          }
+        ]
+      },
+      {
+        "type": "cardio",
+        "name": "Muay Thai",
+        "muscle_group": "cardio",
+        "intervals": [
+          {
+            "interval": 1,
+            "duration_min": 60.0,
+            "incline_pct": 0.0
+          }
+        ]
+      }
+    ]
   },
   "meals": [
     {
