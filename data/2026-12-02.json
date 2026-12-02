@@ -1,0 +1,198 @@
+{
+  "date": "2026-12-02",
+  "notes": "Scale10:29 weight71.6kg,bodywater41.9kg,FFM58.2kg. ComparedDec1 weight+0.1kg,fatmass+0.1,muscleunchanged,SMM+0.2,watermass+0.2. Activity6flights,allrings closed. No breakfast or structured workout supplied. Sleep self-reported03:00-09:30,390min;awake time unknown. KL noodles assumed same minced-pork base asDec1,no onsen egg today. Iced vanilla latte assumed regular350ml dairy/syrup plus20g whipped cream. Milk cloud cake2usual30g slices. WokHey Shanghai fried rice with base grilled chicken estimated700kcal including cooking oil and base egg;extra grilled chicken112.5kcal from officialSG menu https://www.wokhey.sg/food/ (macros estimated),add-on egg assumed regular egg75kcal,extra chilli20kcal. Less-oil request recorded but no numerical calorie deduction because reduction unknown. Restaurant/oil/drink uncertainty roughly +/-300kcal;micros estimated.",
+  "body_metrics": {
+    "weight_kg": 71.6,
+    "bmi": 22.9,
+    "body_fat_pct": 18.7,
+    "fat_mass_kg": 13.4,
+    "muscle_mass_kg": 55.1,
+    "skeletal_muscle_mass_kg": 30.7,
+    "body_water_pct": 58.5,
+    "bone_mineral_kg": 3.1,
+    "protein_mass_kg": 12.5,
+    "bmr_kcal": 1627.0,
+    "visceral_fat": 6,
+    "body_age": 20,
+    "waist_hip_ratio": 0.8
+  },
+  "sleep": {
+    "total_sleep_minutes": 390,
+    "notes": "Self-reported03:00-09:30,6h30m interval;time awake and sleep stages unknown."
+  },
+  "activity": {
+    "move_calories": 660.0,
+    "exercise_minutes": 32,
+    "stand_hours": 14,
+    "steps": 15225,
+    "distance_km": 10.33
+  },
+  "meals": [
+    {
+      "meal_type": "lunch",
+      "description": "Iced vanilla latte with whipped cream;KL handmade noodles with2cheese tofu,minced pork assumed",
+      "calories": 1065.0,
+      "protein_g": 47.5,
+      "carbs_g": 122.0,
+      "fat_g": 43.3,
+      "fiber_g": 3.3,
+      "is_estimated": true,
+      "foods": [
+        {
+          "food_name": "Handmade wheat noodles",
+          "quantity": 250.0,
+          "unit": "g cooked assumed",
+          "calories": 350.0,
+          "protein_g": 11.0,
+          "carbs_g": 70.0,
+          "fat_g": 3.0,
+          "fiber_g": 2.0
+        },
+        {
+          "food_name": "Minced pork",
+          "quantity": 80.0,
+          "unit": "g cooked assumed",
+          "calories": 200.0,
+          "protein_g": 20.0,
+          "carbs_g": 0.0,
+          "fat_g": 13.3,
+          "fiber_g": 0.0
+        },
+        {
+          "food_name": "Noodle sauce,oil and garnish",
+          "quantity": 1.0,
+          "unit": "portion assumed",
+          "calories": 100.0,
+          "protein_g": 1.0,
+          "carbs_g": 8.0,
+          "fat_g": 7.0,
+          "fiber_g": 1.0
+        },
+        {
+          "food_name": "Cheese tofu",
+          "quantity": 2.0,
+          "unit": "pieces assumed50g total",
+          "calories": 110.0,
+          "protein_g": 5.0,
+          "carbs_g": 8.0,
+          "fat_g": 6.5,
+          "fiber_g": 0.3
+        },
+        {
+          "food_name": "Iced vanilla latte",
+          "quantity": 350.0,
+          "unit": "ml assumed;dairy and syrup",
+          "calories": 240.0,
+          "protein_g": 10.0,
+          "carbs_g": 35.0,
+          "fat_g": 7.0,
+          "fiber_g": 0.0
+        },
+        {
+          "food_name": "Whipped cream",
+          "quantity": 20.0,
+          "unit": "g assumed",
+          "calories": 65.0,
+          "protein_g": 0.5,
+          "carbs_g": 1.0,
+          "fat_g": 6.5,
+          "fiber_g": 0.0
+        }
+      ]
+    },
+    {
+      "meal_type": "snacks",
+      "description": "Milk cloud cake2usual30g slices",
+      "calories": 200.0,
+      "protein_g": 3.0,
+      "carbs_g": 27.0,
+      "fat_g": 9.0,
+      "fiber_g": 0.54,
+      "is_estimated": false,
+      "foods": [
+        {
+          "food_name": "Milk cloud cake",
+          "quantity": 2.0,
+          "unit": "30g slices",
+          "calories": 200.0,
+          "protein_g": 3.0,
+          "carbs_g": 27.0,
+          "fat_g": 9.0,
+          "fiber_g": 0.54
+        }
+      ]
+    },
+    {
+      "meal_type": "dinner",
+      "description": "Wok Hey grilled chicken Shanghai fried rice,extra grilled chicken,extra egg,more chilli,less oil",
+      "calories": 907.5,
+      "protein_g": 44.6,
+      "carbs_g": 104.4,
+      "fat_g": 34.5,
+      "fiber_g": 2.5,
+      "is_estimated": true,
+      "foods": [
+        {
+          "food_name": "Shanghai fried rice with base grilled chicken",
+          "quantity": 1.0,
+          "unit": "box estimated;includes base egg/oil",
+          "calories": 700.0,
+          "protein_g": 25.0,
+          "carbs_g": 100.0,
+          "fat_g": 22.2,
+          "fiber_g": 2.0
+        },
+        {
+          "food_name": "Extra grilled chicken",
+          "quantity": 1.0,
+          "unit": "add-on;official calories,estimated macros",
+          "calories": 112.5,
+          "protein_g": 13.0,
+          "carbs_g": 2.0,
+          "fat_g": 5.8,
+          "fiber_g": 0.0
+        },
+        {
+          "food_name": "Extra egg",
+          "quantity": 1.0,
+          "unit": "regular egg assumed",
+          "calories": 75.0,
+          "protein_g": 6.3,
+          "carbs_g": 0.4,
+          "fat_g": 5.3,
+          "fiber_g": 0.0
+        },
+        {
+          "food_name": "Extra chilli",
+          "quantity": 1.0,
+          "unit": "portion assumed",
+          "calories": 20.0,
+          "protein_g": 0.3,
+          "carbs_g": 2.0,
+          "fat_g": 1.2,
+          "fiber_g": 0.5
+        }
+      ]
+    }
+  ],
+  "micros": {
+    "calcium_mg": 520.0,
+    "iron_mg": 8.5,
+    "zinc_mg": 10.0,
+    "b12_ug": 2.8,
+    "potassium_mg": 1900.0,
+    "sodium_mg": 3300.0,
+    "vitamin_c_mg": 15.0,
+    "vitamin_d_ug": 2.0,
+    "omega3_g": 0.4,
+    "magnesium_mg": 190.0,
+    "vitamin_k_ug": 25.0,
+    "vitamin_e_mg": 6.0,
+    "vitamin_a_ug": 450.0,
+    "folate_ug": 190.0,
+    "selenium_ug": 115.0,
+    "epa_dha_mg": 60.0,
+    "choline_mg": 450.0,
+    "iodine_ug": 130.0
+  }
+}
