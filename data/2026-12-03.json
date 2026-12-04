@@ -1,0 +1,178 @@
+{
+  "date": "2026-12-03",
+  "notes": "Scale11:01:71.2kg,water mass41.5kg,FFM58kg. ComparedDec2 weight-0.4kg,fatmass-0.2kg,muscle-0.2kg,SMM-0.2kg,watermass-0.4kg. Activity14flights,all rings closed. No lunch or structured workout supplied. Sleep screenshot296min;chart roughly05:05-10:05 with brief wakes early. Bedtime highlight22:47 conflicts with chart and is not treated as extra sleep. Guava110g uses saved guava reference. Biscoff Munchi assumed one small filled pancake250kcal. Rice250g assumed cooked and fully eaten. Each side halved:chilli/Sichuan fried chicken90g,pork with chilli75g,mapo tofu75g,spinach75g,cauliflower with bacon75g,scrambled egg60g;weights estimated from standard side portions,not supplied measurements. PriorNov30 chicken/pork andNov29 mapo templates scaled byhalf. Restaurant portion/oil uncertainty roughly +/-250kcal;micros estimates. Low total reflects only listed foods.",
+  "body_metrics": {
+    "weight_kg": 71.2,
+    "bmi": 22.7,
+    "body_fat_pct": 18.5,
+    "fat_mass_kg": 13.2,
+    "muscle_mass_kg": 54.9,
+    "skeletal_muscle_mass_kg": 30.5,
+    "body_water_pct": 58.4,
+    "bone_mineral_kg": 3.1,
+    "protein_mass_kg": 12.7,
+    "bmr_kcal": 1623.0,
+    "visceral_fat": 6,
+    "body_age": 20,
+    "waist_hip_ratio": 0.7
+  },
+  "sleep": {
+    "total_sleep_minutes": 296,
+    "notes": "4h56m perDec3 screenshot;chart approximately05:05-10:05 with several brief early wakes. Highlight bedtime22:47 conflicts with chart;not used to add sleep."
+  },
+  "activity": {
+    "move_calories": 747.0,
+    "exercise_minutes": 37,
+    "stand_hours": 15,
+    "steps": 15066,
+    "distance_km": 10.26
+  },
+  "meals": [
+    {
+      "meal_type": "breakfast",
+      "description": "Guava110g",
+      "calories": 67.1,
+      "protein_g": 2.2,
+      "carbs_g": 14.3,
+      "fat_g": 0.825,
+      "fiber_g": 5.06,
+      "is_estimated": false,
+      "foods": [
+        {
+          "food_name": "Guava",
+          "quantity": 110.0,
+          "unit": "g edible",
+          "calories": 67.1,
+          "protein_g": 2.2,
+          "carbs_g": 14.3,
+          "fat_g": 0.825,
+          "fiber_g": 5.06
+        }
+      ]
+    },
+    {
+      "meal_type": "snacks",
+      "description": "Biscoff Munchi pancake;one small filled piece assumed",
+      "calories": 250.0,
+      "protein_g": 3.5,
+      "carbs_g": 36.0,
+      "fat_g": 10.2,
+      "fiber_g": 1.0,
+      "is_estimated": true,
+      "foods": [
+        {
+          "food_name": "Biscoff Munchi pancake",
+          "quantity": 1.0,
+          "unit": "small filled piece assumed",
+          "calories": 250.0,
+          "protein_g": 3.5,
+          "carbs_g": 36.0,
+          "fat_g": 10.2,
+          "fiber_g": 1.0
+        }
+      ]
+    },
+    {
+      "meal_type": "dinner",
+      "description": "Rice250g plus half of each of six Chinese sides",
+      "calories": 1107.5,
+      "protein_g": 48.7,
+      "carbs_g": 101.3,
+      "fat_g": 55.7,
+      "fiber_g": 5.85,
+      "is_estimated": true,
+      "foods": [
+        {
+          "food_name": "White rice",
+          "quantity": 250.0,
+          "unit": "g cooked",
+          "calories": 325.0,
+          "protein_g": 6.0,
+          "carbs_g": 71.3,
+          "fat_g": 0.8,
+          "fiber_g": 0.8
+        },
+        {
+          "food_name": "Sichuan chilli fried chicken",
+          "quantity": 90.0,
+          "unit": "g assumed;half side",
+          "calories": 260.0,
+          "protein_g": 15.0,
+          "carbs_g": 14.0,
+          "fat_g": 16.0,
+          "fiber_g": 0.5
+        },
+        {
+          "food_name": "Chilli pork with peppers",
+          "quantity": 75.0,
+          "unit": "g assumed;half side",
+          "calories": 157.5,
+          "protein_g": 9.5,
+          "carbs_g": 5.0,
+          "fat_g": 11.0,
+          "fiber_g": 0.75
+        },
+        {
+          "food_name": "Mapo tofu",
+          "quantity": 75.0,
+          "unit": "g assumed;half side",
+          "calories": 100.0,
+          "protein_g": 6.0,
+          "carbs_g": 3.0,
+          "fat_g": 7.0,
+          "fiber_g": 0.5
+        },
+        {
+          "food_name": "Stir-fried spinach",
+          "quantity": 75.0,
+          "unit": "g assumed;half side",
+          "calories": 65.0,
+          "protein_g": 2.2,
+          "carbs_g": 3.0,
+          "fat_g": 5.2,
+          "fiber_g": 1.8
+        },
+        {
+          "food_name": "Cauliflower with bacon",
+          "quantity": 75.0,
+          "unit": "g assumed;half side",
+          "calories": 90.0,
+          "protein_g": 3.5,
+          "carbs_g": 4.0,
+          "fat_g": 6.7,
+          "fiber_g": 1.5
+        },
+        {
+          "food_name": "Scrambled egg",
+          "quantity": 60.0,
+          "unit": "g assumed;half side",
+          "calories": 110.0,
+          "protein_g": 6.5,
+          "carbs_g": 1.0,
+          "fat_g": 9.0,
+          "fiber_g": 0.0
+        }
+      ]
+    }
+  ],
+  "micros": {
+    "calcium_mg": 300.0,
+    "iron_mg": 7.0,
+    "zinc_mg": 6.0,
+    "b12_ug": 1.5,
+    "potassium_mg": 1800.0,
+    "sodium_mg": 2400.0,
+    "vitamin_c_mg": 145.0,
+    "vitamin_d_ug": 1.0,
+    "omega3_g": 0.4,
+    "magnesium_mg": 180.0,
+    "vitamin_k_ug": 330.0,
+    "vitamin_e_mg": 6.0,
+    "vitamin_a_ug": 600.0,
+    "folate_ug": 240.0,
+    "selenium_ug": 65.0,
+    "epa_dha_mg": 40.0,
+    "choline_mg": 280.0,
+    "iodine_ug": 45.0
+  }
+}
