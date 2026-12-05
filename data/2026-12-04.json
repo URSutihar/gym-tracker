@@ -1,0 +1,230 @@
+{
+  "date": "2026-12-04",
+  "notes": "Scale at 12:32. Body water mass 40.9 kg and fat-free weight 57.9 kg. Apple Fitness total energy 2539 kcal, 10 flights climbed, all rings closed. No structured workout reported. Three equal portions of mock meat in total. Stall weights, cooking oil, pastry sizes and micronutrients estimated. Assumed side scoops on a single rice plate. Okra and egg estimated together. Cheesecake flavour unconfirmed, using the usual 70 g reference.",
+  "body_metrics": {
+    "weight_kg": 71.2,
+    "bmi": 22.7,
+    "body_fat_pct": 18.7,
+    "fat_mass_kg": 13.3,
+    "muscle_mass_kg": 54.8,
+    "skeletal_muscle_mass_kg": 29.9,
+    "body_water_pct": 57.4,
+    "bone_mineral_kg": 3.1,
+    "protein_mass_kg": 13.3,
+    "bmr_kcal": 1621.0,
+    "visceral_fat": 7,
+    "body_age": 20,
+    "waist_hip_ratio": 0.8
+  },
+  "sleep": {
+    "total_sleep_minutes": 692,
+    "notes": "Apple Health total for Dec 4. Chart spans approximately 22:45 on Dec 3 to 11:25 on Dec 4. Several brief awakenings and a longer awake period around 08:40–09:35. The separate bedtime highlight says 02:08 and does not match the plotted onset."
+  },
+  "activity": {
+    "move_calories": 681.0,
+    "exercise_minutes": 44,
+    "stand_hours": 11,
+    "steps": 17855,
+    "distance_km": 11.92
+  },
+  "meals": [
+    {
+      "meal_type": "lunch",
+      "description": "Vegetarian stall rice plate",
+      "calories": 770.0,
+      "protein_g": 23.5,
+      "carbs_g": 103.0,
+      "fat_g": 29.0,
+      "fiber_g": 7.5,
+      "is_estimated": true,
+      "foods": [
+        {
+          "food_name": "Flavoured rice",
+          "quantity": 200.0,
+          "unit": "g cooked estimated",
+          "calories": 310.0,
+          "protein_g": 5.0,
+          "carbs_g": 56.0,
+          "fat_g": 7.0,
+          "fiber_g": 1.0
+        },
+        {
+          "food_name": "Mock meat",
+          "quantity": 1.0,
+          "unit": "stall portion (~75 g estimated)",
+          "calories": 155.0,
+          "protein_g": 12.0,
+          "carbs_g": 9.0,
+          "fat_g": 8.0,
+          "fiber_g": 1.5
+        },
+        {
+          "food_name": "Beans and potatoes",
+          "quantity": 90.0,
+          "unit": "g estimated",
+          "calories": 90.0,
+          "protein_g": 2.5,
+          "carbs_g": 13.0,
+          "fat_g": 3.0,
+          "fiber_g": 2.5
+        },
+        {
+          "food_name": "Vegetable fritters",
+          "quantity": 60.0,
+          "unit": "g estimated",
+          "calories": 165.0,
+          "protein_g": 3.0,
+          "carbs_g": 19.0,
+          "fat_g": 8.5,
+          "fiber_g": 1.5
+        },
+        {
+          "food_name": "Papadam",
+          "quantity": 1.0,
+          "unit": "piece",
+          "calories": 50.0,
+          "protein_g": 1.0,
+          "carbs_g": 6.0,
+          "fat_g": 2.5,
+          "fiber_g": 1.0
+        }
+      ]
+    },
+    {
+      "meal_type": "snacks",
+      "description": "Two additional lunch-sized mock-meat portions, an egg tart and a cupcake",
+      "calories": 805.0,
+      "protein_g": 31.0,
+      "carbs_g": 80.0,
+      "fat_g": 40.0,
+      "fiber_g": 4.0,
+      "is_estimated": true,
+      "foods": [
+        {
+          "food_name": "Mock meat",
+          "quantity": 2.0,
+          "unit": "stall portion (~75 g estimated)",
+          "calories": 310.0,
+          "protein_g": 24.0,
+          "carbs_g": 18.0,
+          "fat_g": 16.0,
+          "fiber_g": 3.0
+        },
+        {
+          "food_name": "Portuguese egg tart",
+          "quantity": 1.0,
+          "unit": "piece",
+          "calories": 205.0,
+          "protein_g": 3.5,
+          "carbs_g": 23.0,
+          "fat_g": 11.0,
+          "fiber_g": 0.5
+        },
+        {
+          "food_name": "Vanilla lava cupcake",
+          "quantity": 1.0,
+          "unit": "piece",
+          "calories": 290.0,
+          "protein_g": 3.5,
+          "carbs_g": 39.0,
+          "fat_g": 13.0,
+          "fiber_g": 0.5
+        }
+      ]
+    },
+    {
+      "meal_type": "dinner",
+      "description": "Chinese stall rice with Sichuan chilli chicken, chilli pork, okra and egg. Assumed side scoops on a single rice plate.",
+      "calories": 838.5,
+      "protein_g": 35.3,
+      "carbs_g": 94.5,
+      "fat_g": 34.4,
+      "fiber_g": 3.85,
+      "is_estimated": true,
+      "foods": [
+        {
+          "food_name": "White rice",
+          "quantity": 250.0,
+          "unit": "g cooked estimated",
+          "calories": 325.0,
+          "protein_g": 6.0,
+          "carbs_g": 71.3,
+          "fat_g": 0.8,
+          "fiber_g": 0.8
+        },
+        {
+          "food_name": "Sichuan chilli chicken",
+          "quantity": 90.0,
+          "unit": "g estimated",
+          "calories": 260.0,
+          "protein_g": 15.0,
+          "carbs_g": 14.0,
+          "fat_g": 16.0,
+          "fiber_g": 0.5
+        },
+        {
+          "food_name": "Pork with chilli",
+          "quantity": 75.0,
+          "unit": "g estimated",
+          "calories": 157.5,
+          "protein_g": 9.5,
+          "carbs_g": 5.0,
+          "fat_g": 11.0,
+          "fiber_g": 0.75
+        },
+        {
+          "food_name": "Lady’s finger (okra) and egg",
+          "quantity": 90.0,
+          "unit": "g estimated combined",
+          "calories": 96.0,
+          "protein_g": 4.8,
+          "carbs_g": 4.2,
+          "fat_g": 6.6,
+          "fiber_g": 1.8
+        }
+      ]
+    },
+    {
+      "meal_type": "supper",
+      "description": "Cheesecake, using the usual 70 g slice as a proxy",
+      "calories": 237.0,
+      "protein_g": 4.2,
+      "carbs_g": 21.5,
+      "fat_g": 14.9,
+      "fiber_g": 3.5,
+      "is_estimated": true,
+      "foods": [
+        {
+          "food_name": "Cheesecake",
+          "quantity": 70.0,
+          "unit": "g",
+          "calories": 237.0,
+          "protein_g": 4.2,
+          "carbs_g": 21.5,
+          "fat_g": 14.9,
+          "fiber_g": 3.5
+        }
+      ]
+    }
+  ],
+  "micros": {
+    "calcium_mg": 480.0,
+    "iron_mg": 13.0,
+    "zinc_mg": 9.0,
+    "b12_ug": 2.2,
+    "potassium_mg": 2300.0,
+    "sodium_mg": 4000.0,
+    "vitamin_c_mg": 50.0,
+    "vitamin_d_ug": 1.4,
+    "omega3_g": 0.9,
+    "magnesium_mg": 240.0,
+    "vitamin_k_ug": 65.0,
+    "vitamin_e_mg": 8.0,
+    "vitamin_a_ug": 350.0,
+    "folate_ug": 260.0,
+    "selenium_ug": 80.0,
+    "epa_dha_mg": 50.0,
+    "choline_mg": 360.0,
+    "iodine_ug": 65.0
+  }
+}
