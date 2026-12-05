@@ -1,0 +1,141 @@
+{
+  "date": "2026-12-05",
+  "notes": "Apple Fitness recorded 16 flights climbed and 2638 kcal total. All three rings closed. No weigh-in or structured workout supplied. Food estimates assume two average bone-in chicken pieces, one standard cheese fries, a regular sweetened fizz and one full additional dip cup. Piece size and sauce quantity are the largest uncertainties. KFC item descriptions from https://www.kfc.com.sg/menu/am_setmeals.asp . Burger King small onion rings use the Oct 6 tracker estimate. McChicken nutrition from https://www.mcdonalds.com.sg/food-menu/mcchicken/ (391 kcal, 751 mg sodium). Other menu-item values and daily micronutrients are estimates.",
+  "sleep": {
+    "total_sleep_minutes": 491,
+    "notes": "Apple Health recorded 426 minutes asleep, roughly 02:05 to 09:30 with several brief awakenings. Added 65 minutes reported by user for Dec 5, timing unspecified."
+  },
+  "activity": {
+    "move_calories": 774.0,
+    "exercise_minutes": 35,
+    "stand_hours": 13,
+    "steps": 24183,
+    "distance_km": 15.71
+  },
+  "meals": [
+    {
+      "meal_type": "lunch",
+      "description": "KFC Doom menu, cheese fries and a separate jalapeño ranch dip",
+      "calories": 1880.0,
+      "protein_g": 78.0,
+      "carbs_g": 165.0,
+      "fat_g": 101.0,
+      "fiber_g": 8.0,
+      "is_estimated": true,
+      "foods": [
+        {
+          "food_name": "KFC Doom Chicken",
+          "quantity": 2.0,
+          "unit": "bone-in pieces",
+          "calories": 570.0,
+          "protein_g": 45.0,
+          "carbs_g": 22.0,
+          "fat_g": 34.0,
+          "fiber_g": 1.0
+        },
+        {
+          "food_name": "KFC Doom Burger",
+          "quantity": 1.0,
+          "unit": "burger",
+          "calories": 610.0,
+          "protein_g": 27.0,
+          "carbs_g": 58.0,
+          "fat_g": 30.0,
+          "fiber_g": 3.0
+        },
+        {
+          "food_name": "KFC Cheese Fries",
+          "quantity": 1.0,
+          "unit": "standard serving assumed",
+          "calories": 450.0,
+          "protein_g": 6.0,
+          "carbs_g": 48.0,
+          "fat_g": 26.0,
+          "fiber_g": 4.0
+        },
+        {
+          "food_name": "KFC Doom Fizz",
+          "quantity": 1.0,
+          "unit": "regular drink assumed",
+          "calories": 140.0,
+          "protein_g": 0.0,
+          "carbs_g": 35.0,
+          "fat_g": 0.0,
+          "fiber_g": 0.0
+        },
+        {
+          "food_name": "KFC Jalapeño Ranch Dip",
+          "quantity": 1.0,
+          "unit": "full dip cup assumed",
+          "calories": 110.0,
+          "protein_g": 0.0,
+          "carbs_g": 2.0,
+          "fat_g": 11.0,
+          "fiber_g": 0.0
+        }
+      ]
+    },
+    {
+      "meal_type": "dinner",
+      "description": "Burger King Gouda BBQ chicken burger and small onion rings, plus a McDonald’s McChicken",
+      "calories": 1201.0,
+      "protein_g": 43.0,
+      "carbs_g": 124.0,
+      "fat_g": 59.0,
+      "fiber_g": 7.0,
+      "is_estimated": true,
+      "foods": [
+        {
+          "food_name": "Burger King Gouda BBQ chicken burger",
+          "quantity": 1.0,
+          "unit": "burger",
+          "calories": 590.0,
+          "protein_g": 25.0,
+          "carbs_g": 55.0,
+          "fat_g": 30.0,
+          "fiber_g": 3.0
+        },
+        {
+          "food_name": "Burger King onion rings",
+          "quantity": 1.0,
+          "unit": "small",
+          "calories": 220.0,
+          "protein_g": 3.0,
+          "carbs_g": 27.0,
+          "fat_g": 11.0,
+          "fiber_g": 2.0
+        },
+        {
+          "food_name": "McChicken (McDonald’s Singapore)",
+          "quantity": 1.0,
+          "unit": "burger",
+          "calories": 391.0,
+          "protein_g": 15.0,
+          "carbs_g": 42.0,
+          "fat_g": 18.0,
+          "fiber_g": 2.0
+        }
+      ]
+    }
+  ],
+  "micros": {
+    "calcium_mg": 650.0,
+    "iron_mg": 11.0,
+    "zinc_mg": 9.0,
+    "b12_ug": 2.1,
+    "potassium_mg": 2450.0,
+    "sodium_mg": 5700.0,
+    "vitamin_c_mg": 23.0,
+    "vitamin_d_ug": 0.8,
+    "omega3_g": 1.2,
+    "magnesium_mg": 220.0,
+    "vitamin_k_ug": 50.0,
+    "vitamin_e_mg": 9.0,
+    "vitamin_a_ug": 230.0,
+    "folate_ug": 215.0,
+    "selenium_ug": 105.0,
+    "epa_dha_mg": 60.0,
+    "choline_mg": 350.0,
+    "iodine_ug": 55.0
+  }
+}
