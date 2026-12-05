@@ -1,6 +1,8 @@
 {
   "date": "2026-12-04",
-  "notes": "Scale at 12:32. Body water mass 40.9 kg and fat-free weight 57.9 kg. Apple Fitness total energy 2539 kcal, 10 flights climbed, all rings closed. No structured workout reported. Three equal portions of mock meat in total. Stall weights, cooking oil, pastry sizes and micronutrients estimated. Assumed side scoops on a single rice plate. Okra and egg estimated together. Cheesecake flavour unconfirmed, using the usual 70 g reference.",
+  "notes": "Scale at 12:32. Body water mass 40.9 kg and fat-free weight 57.9 kg. Apple Fitness total energy 2539 kcal, 10 flights climbed, all rings closed. Three equal portions of mock meat in total. Stall weights, cooking oil, pastry sizes and micronutrients estimated. Assumed side scoops on a single rice plate. Okra and egg estimated together. Cheesecake flavour unconfirmed, using the usual 70 g reference.",
+  "overall_rpe": 6.0,
+  "gym_minutes": 45,
   "body_metrics": {
     "weight_kg": 71.2,
     "bmi": 22.7,
@@ -26,6 +28,168 @@
     "stand_hours": 11,
     "steps": 17855,
     "distance_km": 11.92
+  },
+  "workout": {
+    "duration_minutes": 45,
+    "notes": "Incline leg press and seated leg curl. Leg raises used bodyweight. Inner thigh and outer thigh were logged as hip adduction and hip abduction, respectively.",
+    "exercises": [
+      {
+        "type": "lifting",
+        "name": "Abdominal Crunch",
+        "muscle_group": "core",
+        "equipment": "cable",
+        "pain_flag": false,
+        "sets": [
+          {
+            "set": 1,
+            "weight_kg": 46.0,
+            "reps": 12
+          },
+          {
+            "set": 2,
+            "weight_kg": 55.0,
+            "reps": 12
+          },
+          {
+            "set": 3,
+            "weight_kg": 68.0,
+            "reps": 12
+          }
+        ]
+      },
+      {
+        "type": "lifting",
+        "name": "Criss-Cross Cable Crunch",
+        "muscle_group": "core",
+        "equipment": "cable",
+        "pain_flag": false,
+        "sets": [
+          {
+            "set": 1,
+            "weight_kg": 46.0,
+            "reps": 12
+          },
+          {
+            "set": 2,
+            "weight_kg": 55.0,
+            "reps": 12
+          }
+        ]
+      },
+      {
+        "type": "lifting",
+        "name": "Reverse Crunch",
+        "muscle_group": "core",
+        "equipment": "cable",
+        "pain_flag": false,
+        "sets": [
+          {
+            "set": 1,
+            "weight_kg": 32.0,
+            "reps": 12
+          },
+          {
+            "set": 2,
+            "weight_kg": 36.0,
+            "reps": 12
+          }
+        ]
+      },
+      {
+        "type": "lifting",
+        "name": "Leg Raise",
+        "muscle_group": "core",
+        "equipment": "bodyweight",
+        "pain_flag": false,
+        "sets": [
+          {
+            "set": 1,
+            "weight_kg": 0.0,
+            "reps": 12
+          },
+          {
+            "set": 2,
+            "weight_kg": 0.0,
+            "reps": 12
+          },
+          {
+            "set": 3,
+            "weight_kg": 0.0,
+            "reps": 12
+          }
+        ]
+      },
+      {
+        "type": "lifting",
+        "name": "Leg Extension",
+        "muscle_group": "quads",
+        "equipment": "machine",
+        "pain_flag": false,
+        "sets": [
+          {
+            "set": 1,
+            "weight_kg": 23.0,
+            "reps": 12
+          }
+        ]
+      },
+      {
+        "type": "lifting",
+        "name": "Leg Press",
+        "muscle_group": "quads",
+        "equipment": "machine",
+        "pain_flag": false,
+        "sets": [
+          {
+            "set": 1,
+            "weight_kg": 136.0,
+            "reps": 12
+          }
+        ]
+      },
+      {
+        "type": "lifting",
+        "name": "Hip Adduction",
+        "muscle_group": "adductors",
+        "equipment": "machine",
+        "pain_flag": false,
+        "sets": [
+          {
+            "set": 1,
+            "weight_kg": 23.0,
+            "reps": 12
+          }
+        ]
+      },
+      {
+        "type": "lifting",
+        "name": "Hip Abduction",
+        "muscle_group": "abductors",
+        "equipment": "machine",
+        "pain_flag": false,
+        "sets": [
+          {
+            "set": 1,
+            "weight_kg": 23.0,
+            "reps": 12
+          }
+        ]
+      },
+      {
+        "type": "lifting",
+        "name": "Leg Curl",
+        "muscle_group": "hamstrings",
+        "equipment": "machine",
+        "pain_flag": false,
+        "sets": [
+          {
+            "set": 1,
+            "weight_kg": 23.0,
+            "reps": 12
+          }
+        ]
+      }
+    ]
   },
   "meals": [
     {
