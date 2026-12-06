@@ -1,0 +1,203 @@
+{
+  "date": "2026-12-06",
+  "notes": "Apple Fitness total energy 2518 kcal, 0 flights climbed. All rings closed. No scale reading or structured workout supplied. Lunch uses the confirmed full instant noodle packet and estimates of 40 g cooked per meat. Dinner assumes 150 g cooked unbreaded chicken, one portion of sauce/oil, 200 g cooked rice, 50 g kimchi, 20 g light puffed chips as on Dec 1. Restaurant macros and daily micros estimated. Pudding uses the saved estimated 150 g template.",
+  "sleep": {
+    "total_sleep_minutes": 512,
+    "notes": "Apple Health showed 9 h 37 min (577 min). Deducted 65 min already assigned to Dec 5, leaving 8 h 32 min. Chart shows a main morning block and a separate late-afternoon block."
+  },
+  "activity": {
+    "move_calories": 681.0,
+    "exercise_minutes": 72,
+    "stand_hours": 10,
+    "steps": 13514,
+    "distance_km": 10.12
+  },
+  "meals": [
+    {
+      "meal_type": "lunch",
+      "description": "Small dry mala with one full packet of instant noodles, three small meat portions, lettuce and mushrooms",
+      "calories": 849.0,
+      "protein_g": 45.8,
+      "carbs_g": 69.0,
+      "fat_g": 40.5,
+      "fiber_g": 4.7,
+      "is_estimated": true,
+      "foods": [
+        {
+          "food_name": "Instant noodles",
+          "quantity": 1.0,
+          "unit": "packet confirmed",
+          "calories": 460.0,
+          "protein_g": 10.0,
+          "carbs_g": 63.0,
+          "fat_g": 16.0,
+          "fiber_g": 3.0
+        },
+        {
+          "food_name": "Lettuce",
+          "quantity": 60.0,
+          "unit": "g assumed",
+          "calories": 9.0,
+          "protein_g": 0.8,
+          "carbs_g": 1.7,
+          "fat_g": 0.1,
+          "fiber_g": 0.8
+        },
+        {
+          "food_name": "Mushrooms",
+          "quantity": 40.0,
+          "unit": "g estimated",
+          "calories": 9.0,
+          "protein_g": 1.2,
+          "carbs_g": 1.3,
+          "fat_g": 0.1,
+          "fiber_g": 0.4
+        },
+        {
+          "food_name": "Chicken breast",
+          "quantity": 40.0,
+          "unit": "g cooked estimated",
+          "calories": 66.0,
+          "protein_g": 12.4,
+          "carbs_g": 0.0,
+          "fat_g": 1.4,
+          "fiber_g": 0.0
+        },
+        {
+          "food_name": "Chicken thigh",
+          "quantity": 40.0,
+          "unit": "g cooked estimated",
+          "calories": 84.0,
+          "protein_g": 10.4,
+          "carbs_g": 0.0,
+          "fat_g": 4.7,
+          "fiber_g": 0.0
+        },
+        {
+          "food_name": "Pork",
+          "quantity": 40.0,
+          "unit": "g cooked estimated",
+          "calories": 96.0,
+          "protein_g": 10.0,
+          "carbs_g": 0.0,
+          "fat_g": 6.2,
+          "fiber_g": 0.0
+        },
+        {
+          "food_name": "Mala seasoning and oil",
+          "quantity": 1.0,
+          "unit": "small portion",
+          "calories": 125.0,
+          "protein_g": 1.0,
+          "carbs_g": 3.0,
+          "fat_g": 12.0,
+          "fiber_g": 0.5
+        }
+      ]
+    },
+    {
+      "meal_type": "snacks",
+      "description": "One saved 150 g banana pudding serving",
+      "calories": 205.0,
+      "protein_g": 3.0,
+      "carbs_g": 33.0,
+      "fat_g": 6.5,
+      "fiber_g": 0.8,
+      "is_estimated": false,
+      "foods": [
+        {
+          "food_name": "Banana pudding",
+          "quantity": 150.0,
+          "unit": "g, saved template",
+          "calories": 205.0,
+          "protein_g": 3.0,
+          "carbs_g": 33.0,
+          "fat_g": 6.5,
+          "fiber_g": 0.8
+        }
+      ]
+    },
+    {
+      "meal_type": "dinner",
+      "description": "Stir-fried chicken pot with one bowl of rice, kimchi and chips",
+      "calories": 790.0,
+      "protein_g": 45.3,
+      "carbs_g": 81.5,
+      "fat_g": 30.7,
+      "fiber_g": 2.0,
+      "is_estimated": true,
+      "foods": [
+        {
+          "food_name": "Cooked chicken,unbreaded",
+          "quantity": 150.0,
+          "unit": "g assumed",
+          "calories": 315.0,
+          "protein_g": 39.0,
+          "carbs_g": 0.0,
+          "fat_g": 17.7,
+          "fiber_g": 0.0
+        },
+        {
+          "food_name": "Stir-fry sauce and cooking oil",
+          "quantity": 1.0,
+          "unit": "portion estimated",
+          "calories": 100.0,
+          "protein_g": 0.0,
+          "carbs_g": 7.0,
+          "fat_g": 8.0,
+          "fiber_g": 0.0
+        },
+        {
+          "food_name": "White rice",
+          "quantity": 200.0,
+          "unit": "g cooked assumed;one bowl",
+          "calories": 260.0,
+          "protein_g": 4.8,
+          "carbs_g": 57.0,
+          "fat_g": 0.6,
+          "fiber_g": 0.6
+        },
+        {
+          "food_name": "Kimchi",
+          "quantity": 50.0,
+          "unit": "g assumed",
+          "calories": 15.0,
+          "protein_g": 1.0,
+          "carbs_g": 2.5,
+          "fat_g": 0.2,
+          "fiber_g": 1.2
+        },
+        {
+          "food_name": "Light colourful puffed crackers",
+          "quantity": 20.0,
+          "unit": "g assumed",
+          "calories": 100.0,
+          "protein_g": 0.5,
+          "carbs_g": 15.0,
+          "fat_g": 4.2,
+          "fiber_g": 0.2
+        }
+      ]
+    }
+  ],
+  "micros": {
+    "calcium_mg": 280.0,
+    "iron_mg": 7.5,
+    "zinc_mg": 7.5,
+    "b12_ug": 1.7,
+    "potassium_mg": 1750.0,
+    "sodium_mg": 3650.0,
+    "vitamin_c_mg": 15.0,
+    "vitamin_d_ug": 0.7,
+    "omega3_g": 0.6,
+    "magnesium_mg": 155.0,
+    "vitamin_k_ug": 65.0,
+    "vitamin_e_mg": 5.0,
+    "vitamin_a_ug": 190.0,
+    "folate_ug": 145.0,
+    "selenium_ug": 90.0,
+    "epa_dha_mg": 35.0,
+    "choline_mg": 245.0,
+    "iodine_ug": 50.0
+  }
+}
