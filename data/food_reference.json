@@ -689,6 +689,21 @@
       "fiber_g": 0.0,
       "confirmed": "2026-11-29",
       "notes": "All carbs are sugar. Also ~2ug vitamin B12 and ~100mg sodium per can."
+    },
+    {
+      "name": "Mochi (usual 113 kcal piece)",
+      "aliases": [
+        "usual mochi",
+        "113 kcal mochi"
+      ],
+      "serving": "1 piece",
+      "calories": 113,
+      "protein_g": 1.7,
+      "carbs_g": 21.4,
+      "fat_g": 2.3,
+      "fiber_g": 0.4,
+      "confirmed": "2026-12-07",
+      "notes": "Calories and piece count supplied by user. Macronutrients and fiber estimated using the proportions of the previously logged mochi."
     }
   ]
 }

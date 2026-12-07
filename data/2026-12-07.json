@@ -1,0 +1,188 @@
+{
+  "date": "2026-12-07",
+  "notes": "Scale at 12:21, body water mass 41.4 kg, fat-free weight 58.6 kg. Watch total 2568 kcal, 18 flights climbed, all rings closed. No structured workout reported. Mochi calories and one curry tub confirmed by user. Lunch portions estimated using 250 g cooked rice, 90 g chicken, 80 g egg tofu and two mock meat scoops of about 75 g each. Dinner uses McDonald’s Singapore nutrition (food-menu/mcchicken/, chickenmccrispyspicy, chicken-mcnuggets-6pc, curry-sauce), providing approximately 4263 mg sodium. Full-day micronutrients are estimates.",
+  "body_metrics": {
+    "weight_kg": 72.6,
+    "bmi": 23.2,
+    "body_fat_pct": 19.3,
+    "fat_mass_kg": 14.0,
+    "muscle_mass_kg": 55.4,
+    "skeletal_muscle_mass_kg": 30.2,
+    "body_water_pct": 57.0,
+    "bone_mineral_kg": 3.1,
+    "protein_mass_kg": 13.4,
+    "bmr_kcal": 1636.0,
+    "visceral_fat": 7,
+    "body_age": 20,
+    "waist_hip_ratio": 0.8
+  },
+  "sleep": {
+    "total_sleep_minutes": 328,
+    "notes": "Apple Health, roughly 05:40 to 11:15, two brief awake periods. December average displayed as 7 h 36 min."
+  },
+  "activity": {
+    "move_calories": 682.0,
+    "exercise_minutes": 40,
+    "stand_hours": 15,
+    "steps": 15648,
+    "distance_km": 10.92
+  },
+  "meals": [
+    {
+      "meal_type": "breakfast",
+      "description": "One usual mochi, user-confirmed 113 kcal with estimated macros",
+      "calories": 113.0,
+      "protein_g": 1.7,
+      "carbs_g": 21.4,
+      "fat_g": 2.3,
+      "fiber_g": 0.4,
+      "is_estimated": true,
+      "foods": [
+        {
+          "food_name": "Mochi",
+          "quantity": 1.0,
+          "unit": "piece",
+          "calories": 113.0,
+          "protein_g": 1.7,
+          "carbs_g": 21.4,
+          "fat_g": 2.3,
+          "fiber_g": 0.4
+        }
+      ]
+    },
+    {
+      "meal_type": "lunch",
+      "description": "Mixed rice with chicken, egg tofu, two portions of mock meat and one fried egg",
+      "calories": 1025.0,
+      "protein_g": 61.5,
+      "carbs_g": 99.8,
+      "fat_g": 41.3,
+      "fiber_g": 4.4,
+      "is_estimated": true,
+      "foods": [
+        {
+          "food_name": "White rice",
+          "quantity": 250.0,
+          "unit": "g cooked estimated",
+          "calories": 325.0,
+          "protein_g": 6.0,
+          "carbs_g": 71.3,
+          "fat_g": 0.8,
+          "fiber_g": 0.8
+        },
+        {
+          "food_name": "Stall chicken",
+          "quantity": 90.0,
+          "unit": "g cooked estimated",
+          "calories": 190.0,
+          "protein_g": 20.0,
+          "carbs_g": 5.0,
+          "fat_g": 10.0,
+          "fiber_g": 0.2
+        },
+        {
+          "food_name": "Egg tofu",
+          "quantity": 80.0,
+          "unit": "g cooked estimated",
+          "calories": 100.0,
+          "protein_g": 5.0,
+          "carbs_g": 5.0,
+          "fat_g": 6.5,
+          "fiber_g": 0.4
+        },
+        {
+          "food_name": "Mock meat",
+          "quantity": 2.0,
+          "unit": "stall portion (~75 g estimated)",
+          "calories": 310.0,
+          "protein_g": 24.0,
+          "carbs_g": 18.0,
+          "fat_g": 16.0,
+          "fiber_g": 3.0
+        },
+        {
+          "food_name": "Fried egg",
+          "quantity": 1.0,
+          "unit": "egg",
+          "calories": 100.0,
+          "protein_g": 6.5,
+          "carbs_g": 0.5,
+          "fat_g": 8.0,
+          "fiber_g": 0.0
+        }
+      ]
+    },
+    {
+      "meal_type": "dinner",
+      "description": "McDonald’s Singapore. Published standard servings, nuggets scaled from 6 pieces to 17.",
+      "calories": 1892.0,
+      "protein_g": 94.27,
+      "carbs_g": 139.47,
+      "fat_g": 105.13,
+      "fiber_g": 7.83,
+      "is_estimated": false,
+      "foods": [
+        {
+          "food_name": "McChicken",
+          "quantity": 1.0,
+          "unit": "burger",
+          "calories": 391.0,
+          "protein_g": 15.0,
+          "carbs_g": 42.0,
+          "fat_g": 18.0,
+          "fiber_g": 2.0
+        },
+        {
+          "food_name": "Chicken McCrispy Spicy",
+          "quantity": 2.0,
+          "unit": "pieces",
+          "calories": 689.0,
+          "protein_g": 39.0,
+          "carbs_g": 42.0,
+          "fat_g": 41.0,
+          "fiber_g": 3.0
+        },
+        {
+          "food_name": "Chicken McNuggets",
+          "quantity": 17.0,
+          "unit": "pieces",
+          "calories": 773.5,
+          "protein_g": 39.67,
+          "carbs_g": 48.17,
+          "fat_g": 45.33,
+          "fiber_g": 2.83
+        },
+        {
+          "food_name": "Curry sauce",
+          "quantity": 1.0,
+          "unit": "tub",
+          "calories": 38.5,
+          "protein_g": 0.6,
+          "carbs_g": 7.3,
+          "fat_g": 0.8,
+          "fiber_g": 0.0
+        }
+      ]
+    }
+  ],
+  "micros": {
+    "calcium_mg": 430.0,
+    "iron_mg": 12.0,
+    "zinc_mg": 10.0,
+    "b12_ug": 2.7,
+    "potassium_mg": 2200.0,
+    "sodium_mg": 5900.0,
+    "vitamin_c_mg": 7.0,
+    "vitamin_d_ug": 1.4,
+    "omega3_g": 1.2,
+    "magnesium_mg": 215.0,
+    "vitamin_k_ug": 35.0,
+    "vitamin_e_mg": 9.0,
+    "vitamin_a_ug": 170.0,
+    "folate_ug": 215.0,
+    "selenium_ug": 135.0,
+    "epa_dha_mg": 75.0,
+    "choline_mg": 530.0,
+    "iodine_ug": 75.0
+  }
+}
