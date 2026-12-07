@@ -1,6 +1,6 @@
 {
   "date": "2026-12-07",
-  "notes": "Scale at 12:21, body water mass 41.4 kg, fat-free weight 58.6 kg. Watch total 2568 kcal, 18 flights climbed, all rings closed. No structured workout reported. Mochi calories and one curry tub confirmed by user. Lunch portions estimated using 250 g cooked rice, 90 g chicken, 80 g egg tofu and two mock meat scoops of about 75 g each. Dinner uses McDonald’s Singapore nutrition (food-menu/mcchicken/, chickenmccrispyspicy, chicken-mcnuggets-6pc, curry-sauce), providing approximately 4263 mg sodium. Full-day micronutrients are estimates.",
+  "notes": "Scale at 12:21, body water mass 41.4 kg, fat-free weight 58.6 kg. Watch total 2568 kcal, 18 flights climbed, all rings closed. Reported 120 minutes of Muay Thai. Mochi calories and one curry tub confirmed by user. Lunch portions estimated using 250 g cooked rice, 90 g chicken, 80 g egg tofu and two mock meat scoops of about 75 g each. Dinner uses McDonald’s Singapore nutrition (food-menu/mcchicken/, chickenmccrispyspicy, chicken-mcnuggets-6pc, curry-sauce), providing approximately 4263 mg sodium. Full-day micronutrients are estimates.",
   "body_metrics": {
     "weight_kg": 72.6,
     "bmi": 23.2,
@@ -26,6 +26,24 @@
     "stand_hours": 15,
     "steps": 15648,
     "distance_km": 10.92
+  },
+  "workout": {
+    "duration_minutes": 120,
+    "notes": "User-reported two-hour Muay Thai session.",
+    "exercises": [
+      {
+        "type": "cardio",
+        "name": "Muay Thai",
+        "muscle_group": "cardio",
+        "intervals": [
+          {
+            "interval": 1,
+            "duration_min": 120.0,
+            "incline_pct": 0.0
+          }
+        ]
+      }
+    ]
   },
   "meals": [
     {
