@@ -1,0 +1,171 @@
+{
+  "date": "2026-12-08",
+  "notes": "Apple Fitness 19 flights and 2549 total kcal. All three rings closed. No weigh-in or structured workout supplied. Intake covers reported snacks and dinner. Cone matches Nov 9 label. Mango soda syrup and cream estimated. Bánh mì uses Nov 4 sandwich estimate plus about 50 g cooked chicken for the generous filling. Bowl estimates use Jul 8 Dabba Street chicken, cheese and aioli portions with a full biryani rice base, onion bhaji and hummus. Cheesecake uses the usual 70 g cookies-and-cream reference as a proxy. Restaurant portions and micronutrients estimated.",
+  "sleep": {
+    "total_sleep_minutes": 438,
+    "notes": "Apple Health: 7 h 18 min asleep in a window of roughly 02:05–10:00 with several brief awakenings mainly in the first half. Displayed December average 7 h 34 min."
+  },
+  "activity": {
+    "move_calories": 672.0,
+    "exercise_minutes": 52,
+    "stand_hours": 12,
+    "steps": 15851,
+    "distance_km": 10.75
+  },
+  "meals": [
+    {
+      "meal_type": "snacks",
+      "description": "Previous vanilla cone and one mango Italian soda with whipped cream",
+      "calories": 410.0,
+      "protein_g": 3.5,
+      "carbs_g": 66.0,
+      "fat_g": 14.5,
+      "fiber_g": 0.5,
+      "is_estimated": true,
+      "foods": [
+        {
+          "food_name": "Vanilla ice-cream cone",
+          "quantity": 1.0,
+          "unit": "cone",
+          "calories": 190.0,
+          "protein_g": 3.0,
+          "carbs_g": 24.0,
+          "fat_g": 9.0,
+          "fiber_g": 0.5
+        },
+        {
+          "food_name": "Mango Italian soda",
+          "quantity": 1.0,
+          "unit": "regular syrup-sweetened drink (estimated)",
+          "calories": 160.0,
+          "protein_g": 0.0,
+          "carbs_g": 40.0,
+          "fat_g": 0.0,
+          "fiber_g": 0.0
+        },
+        {
+          "food_name": "Whipped cream",
+          "quantity": 20.0,
+          "unit": "g estimated",
+          "calories": 60.0,
+          "protein_g": 0.5,
+          "carbs_g": 2.0,
+          "fat_g": 5.5,
+          "fiber_g": 0.0
+        }
+      ]
+    },
+    {
+      "meal_type": "dinner",
+      "description": "Chicken bánh mì, Dabba Street tandoori chicken biryani bowl with selected toppings, and one 70 g cheesecake",
+      "calories": 1927.0,
+      "protein_g": 102.9,
+      "carbs_g": 176.0,
+      "fat_g": 88.7,
+      "fiber_g": 13.0,
+      "is_estimated": true,
+      "foods": [
+        {
+          "food_name": "Grilled lemongrass chicken bánh mì, generous filling",
+          "quantity": 1.0,
+          "unit": "sandwich",
+          "calories": 690.0,
+          "protein_g": 45.0,
+          "carbs_g": 75.0,
+          "fat_g": 22.0,
+          "fiber_g": 5.0
+        },
+        {
+          "food_name": "Biryani rice",
+          "quantity": 200.0,
+          "unit": "g cooked estimated",
+          "calories": 305.0,
+          "protein_g": 5.0,
+          "carbs_g": 56.0,
+          "fat_g": 6.5,
+          "fiber_g": 1.0
+        },
+        {
+          "food_name": "Tandoori chicken (~150g cooked)",
+          "quantity": 150.0,
+          "unit": "g",
+          "calories": 250.0,
+          "protein_g": 35.0,
+          "carbs_g": 0.0,
+          "fat_g": 12.0,
+          "fiber_g": 0.0
+        },
+        {
+          "food_name": "Onion bhaji",
+          "quantity": 50.0,
+          "unit": "g estimated",
+          "calories": 145.0,
+          "protein_g": 3.0,
+          "carbs_g": 16.0,
+          "fat_g": 7.5,
+          "fiber_g": 1.7
+        },
+        {
+          "food_name": "Shredded mozzarella + red cheddar",
+          "quantity": 35.0,
+          "unit": "g",
+          "calories": 125.0,
+          "protein_g": 8.0,
+          "carbs_g": 1.0,
+          "fat_g": 10.0,
+          "fiber_g": 0.0
+        },
+        {
+          "food_name": "Roasted bell pepper hummus",
+          "quantity": 35.0,
+          "unit": "g estimated",
+          "calories": 75.0,
+          "protein_g": 2.5,
+          "carbs_g": 5.5,
+          "fat_g": 4.8,
+          "fiber_g": 1.8
+        },
+        {
+          "food_name": "Garlic Aioli",
+          "quantity": 20.0,
+          "unit": "g",
+          "calories": 100.0,
+          "protein_g": 0.2,
+          "carbs_g": 1.0,
+          "fat_g": 11.0,
+          "fiber_g": 0.0
+        },
+        {
+          "food_name": "Cheesecake (usual 70 g slice)",
+          "quantity": 70.0,
+          "unit": "g",
+          "calories": 237.0,
+          "protein_g": 4.2,
+          "carbs_g": 21.5,
+          "fat_g": 14.9,
+          "fiber_g": 3.5
+        }
+      ]
+    }
+  ],
+  "micros": {
+    "calcium_mg": 650.0,
+    "iron_mg": 10.0,
+    "zinc_mg": 9.0,
+    "b12_ug": 2.3,
+    "potassium_mg": 2050.0,
+    "sodium_mg": 3050.0,
+    "vitamin_c_mg": 30.0,
+    "vitamin_d_ug": 1.0,
+    "omega3_g": 0.7,
+    "magnesium_mg": 210.0,
+    "vitamin_k_ug": 55.0,
+    "vitamin_e_mg": 7.0,
+    "vitamin_a_ug": 370.0,
+    "folate_ug": 210.0,
+    "selenium_ug": 100.0,
+    "epa_dha_mg": 50.0,
+    "choline_mg": 330.0,
+    "iodine_ug": 65.0
+  }
+}
