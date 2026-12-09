@@ -1,0 +1,193 @@
+{
+  "date": "2026-12-09",
+  "notes": "Apple Fitness: 2564 total kcal, 13 flights climbed, 7 idle hours. No weigh-in or separate training session reported. Lunch uses Dec 2 KL portions with two 80 g minced pork portions and extra chili paste. Dinner assumed 250 g cooked rice, one side each (120 g chili pork, 120 g sweet and sour pork, 80 g chilled smoked duck). Both Minute Maid servings counted at 60 kcal. Cone 200 kcal and snack drink 60 kcal user-supplied; snack macros estimated. Restaurant portions, cooking oil and micronutrients estimated; drink fortification unknown.",
+  "sleep": {
+    "total_sleep_minutes": 356,
+    "notes": "Apple Health: approx. 02:25–08:45 with several brief awakenings; displayed December average 7 h 22 min."
+  },
+  "activity": {
+    "move_calories": 695.0,
+    "exercise_minutes": 35,
+    "stand_hours": 16,
+    "steps": 15228,
+    "distance_km": 10.53
+  },
+  "meals": [
+    {
+      "meal_type": "lunch",
+      "description": "KL handmade noodles with double minced pork, two cheese tofu pieces and chili paste",
+      "calories": 995.0,
+      "protein_g": 57.5,
+      "carbs_g": 89.0,
+      "fat_g": 45.4,
+      "fiber_g": 3.8,
+      "is_estimated": true,
+      "foods": [
+        {
+          "food_name": "Handmade wheat noodles",
+          "quantity": 250.0,
+          "unit": "g cooked assumed",
+          "calories": 350.0,
+          "protein_g": 11.0,
+          "carbs_g": 70.0,
+          "fat_g": 3.0,
+          "fiber_g": 2.0
+        },
+        {
+          "food_name": "Minced pork",
+          "quantity": 160.0,
+          "unit": "g cooked estimated (usual portion plus one extra)",
+          "calories": 400.0,
+          "protein_g": 40.0,
+          "carbs_g": 0.0,
+          "fat_g": 26.6,
+          "fiber_g": 0.0
+        },
+        {
+          "food_name": "Noodle sauce,oil and garnish",
+          "quantity": 1.0,
+          "unit": "portion assumed",
+          "calories": 100.0,
+          "protein_g": 1.0,
+          "carbs_g": 8.0,
+          "fat_g": 7.0,
+          "fiber_g": 1.0
+        },
+        {
+          "food_name": "Cheese tofu",
+          "quantity": 2.0,
+          "unit": "pieces assumed50g total",
+          "calories": 110.0,
+          "protein_g": 5.0,
+          "carbs_g": 8.0,
+          "fat_g": 6.5,
+          "fiber_g": 0.3
+        },
+        {
+          "food_name": "Chili paste",
+          "quantity": 15.0,
+          "unit": "g estimated",
+          "calories": 35.0,
+          "protein_g": 0.5,
+          "carbs_g": 3.0,
+          "fat_g": 2.3,
+          "fiber_g": 0.5
+        }
+      ]
+    },
+    {
+      "meal_type": "snacks",
+      "description": "Ice-cream cone and Minute Maid orange drink",
+      "calories": 260.0,
+      "protein_g": 3.0,
+      "carbs_g": 41.0,
+      "fat_g": 9.5,
+      "fiber_g": 0.5,
+      "is_estimated": true,
+      "foods": [
+        {
+          "food_name": "Ice-cream cone",
+          "quantity": 1.0,
+          "unit": "cone",
+          "calories": 200.0,
+          "protein_g": 3.0,
+          "carbs_g": 26.0,
+          "fat_g": 9.5,
+          "fiber_g": 0.5
+        },
+        {
+          "food_name": "Minute Maid orange drink",
+          "quantity": 1.0,
+          "unit": "serving",
+          "calories": 60.0,
+          "protein_g": 0.0,
+          "carbs_g": 15.0,
+          "fat_g": 0.0,
+          "fiber_g": 0.0
+        }
+      ]
+    },
+    {
+      "meal_type": "dinner",
+      "description": "Chinese stall rice with chili pork, sweet and sour pork, chilled smoked duck and Minute Maid",
+      "calories": 1135.0,
+      "protein_g": 53.0,
+      "carbs_g": 119.3,
+      "fat_g": 48.8,
+      "fiber_g": 2.6,
+      "is_estimated": true,
+      "foods": [
+        {
+          "food_name": "White rice",
+          "quantity": 250.0,
+          "unit": "g cooked estimated",
+          "calories": 325.0,
+          "protein_g": 6.0,
+          "carbs_g": 71.3,
+          "fat_g": 0.8,
+          "fiber_g": 0.8
+        },
+        {
+          "food_name": "Chilli pork stir-fry (one scoop)",
+          "quantity": 120.0,
+          "unit": "g",
+          "calories": 250.0,
+          "protein_g": 15.0,
+          "carbs_g": 8.0,
+          "fat_g": 18.0,
+          "fiber_g": 1.0
+        },
+        {
+          "food_name": "Sweet and sour pork",
+          "quantity": 120.0,
+          "unit": "g estimated",
+          "calories": 300.0,
+          "protein_g": 14.0,
+          "carbs_g": 25.0,
+          "fat_g": 16.0,
+          "fiber_g": 0.8
+        },
+        {
+          "food_name": "Smoked duck",
+          "quantity": 80.0,
+          "unit": "g",
+          "calories": 200.0,
+          "protein_g": 18.0,
+          "carbs_g": 0.0,
+          "fat_g": 14.0,
+          "fiber_g": 0.0
+        },
+        {
+          "food_name": "Minute Maid orange drink",
+          "quantity": 1.0,
+          "unit": "serving",
+          "calories": 60.0,
+          "protein_g": 0.0,
+          "carbs_g": 15.0,
+          "fat_g": 0.0,
+          "fiber_g": 0.0
+        }
+      ]
+    }
+  ],
+  "micros": {
+    "calcium_mg": 340.0,
+    "iron_mg": 10.0,
+    "zinc_mg": 13.0,
+    "b12_ug": 3.2,
+    "potassium_mg": 2000.0,
+    "sodium_mg": 4000.0,
+    "vitamin_c_mg": 30.0,
+    "vitamin_d_ug": 1.0,
+    "omega3_g": 0.6,
+    "magnesium_mg": 180.0,
+    "vitamin_k_ug": 25.0,
+    "vitamin_e_mg": 5.0,
+    "vitamin_a_ug": 160.0,
+    "folate_ug": 130.0,
+    "selenium_ug": 115.0,
+    "epa_dha_mg": 45.0,
+    "choline_mg": 350.0,
+    "iodine_ug": 40.0
+  }
+}
