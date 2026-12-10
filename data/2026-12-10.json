@@ -1,6 +1,6 @@
 {
   "date": "2026-12-10",
-  "notes": "Apple Fitness: 51 flights climbed, 2563 total kcal, 12 idle hours. No separate workout or weigh-in supplied. Meal estimates use Dec 7 mixed-rice portions and the Nov 15 two-packet mala portions for noodles, cheese tofu, cabbage and oil. Pork belly energy density from Oct 8. Meat weights, tofu preparation, vegetable portions and consumed oil estimated. Micronutrients are approximate, particularly sodium from sauces and noodles.",
+  "notes": "Apple Fitness: 51 flights climbed, 2563 total kcal, 12 idle hours. No separate workout or weigh-in supplied. Meal estimates use Dec 7 mixed-rice portions and the Nov 15 two-packet mala portions for noodles, cheese tofu, cabbage and oil. Pork belly energy density from Oct 8. Meat weights, tofu preparation, vegetable portions and consumed oil estimated. Micronutrients are approximate, particularly sodium from sauces and noodles. Cream puff uses the saved regular-piece estimate.",
   "sleep": {
     "total_sleep_minutes": 601,
     "notes": "Apple Health shows two blocks approximately 02:35–09:05 and 14:00–18:05 with brief awakenings. Displayed seven-day average 7 h 34 min."
@@ -77,11 +77,11 @@
     },
     {
       "meal_type": "dinner",
-      "description": "Dry mala with two instant noodle packets, two cheese tofu pieces, cabbage, mushrooms, chicken, pork and pork belly",
-      "calories": 1950.0,
-      "protein_g": 80.8,
-      "carbs_g": 158.4,
-      "fat_g": 107.3,
+      "description": "Dry mala with two instant noodle packets, two cheese tofu pieces, cabbage, mushrooms, chicken, pork and pork belly; one regular cream puff for dessert",
+      "calories": 2130.0,
+      "protein_g": 83.8,
+      "carbs_g": 176.4,
+      "fat_g": 118.3,
       "fiber_g": 12.8,
       "is_estimated": true,
       "foods": [
@@ -164,28 +164,38 @@
           "carbs_g": 10.0,
           "fat_g": 23.0,
           "fiber_g": 1.0
+        },
+        {
+          "food_name": "Cream puff",
+          "quantity": 1.0,
+          "unit": "regular piece",
+          "calories": 180.0,
+          "protein_g": 3.0,
+          "carbs_g": 18.0,
+          "fat_g": 11.0,
+          "fiber_g": 0.0
         }
       ]
     }
   ],
   "micros": {
-    "calcium_mg": 530.0,
-    "iron_mg": 12.0,
-    "zinc_mg": 12.0,
-    "b12_ug": 2.6,
-    "potassium_mg": 2400.0,
-    "sodium_mg": 4900.0,
+    "calcium_mg": 565.0,
+    "iron_mg": 12.4,
+    "zinc_mg": 12.2,
+    "b12_ug": 2.7,
+    "potassium_mg": 2450.0,
+    "sodium_mg": 4965.0,
     "vitamin_c_mg": 65.0,
-    "vitamin_d_ug": 0.8,
+    "vitamin_d_ug": 0.9,
     "omega3_g": 1.0,
-    "magnesium_mg": 240.0,
+    "magnesium_mg": 245.0,
     "vitamin_k_ug": 160.0,
     "vitamin_e_mg": 7.0,
-    "vitamin_a_ug": 250.0,
-    "folate_ug": 240.0,
-    "selenium_ug": 105.0,
+    "vitamin_a_ug": 300.0,
+    "folate_ug": 250.0,
+    "selenium_ug": 109.0,
     "epa_dha_mg": 55.0,
-    "choline_mg": 360.0,
-    "iodine_ug": 50.0
+    "choline_mg": 378.0,
+    "iodine_ug": 55.0
   }
 }
