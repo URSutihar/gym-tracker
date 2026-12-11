@@ -1,6 +1,6 @@
 {
   "date": "2026-12-10",
-  "notes": "Apple Fitness: 51 flights climbed, 2563 total kcal, 12 idle hours. No separate workout or weigh-in supplied. Meal estimates use Dec 7 mixed-rice portions and the Nov 15 two-packet mala portions for noodles, cheese tofu, cabbage and oil. Pork belly energy density from Oct 8. Meat weights, tofu preparation, vegetable portions and consumed oil estimated. Micronutrients are approximate, particularly sodium from sauces and noodles. Cream puff uses the saved regular-piece estimate.",
+  "notes": "Apple Fitness: 51 flights climbed, 2563 total kcal, 12 idle hours. No separate workout or weigh-in supplied. Meal estimates use Dec 7 mixed-rice portions and the Nov 15 two-packet mala portions for noodles, cheese tofu, cabbage and oil. Pork belly energy density from Oct 8. Meat weights, tofu preparation, vegetable portions and consumed oil estimated. Micronutrients are approximate, particularly sodium from sauces and noodles. Cream puff uses the saved regular-piece estimate. Breakfast guava uses the saved Thai pink guava reference per 100 g edible.",
   "sleep": {
     "total_sleep_minutes": 601,
     "notes": "Apple Health shows two blocks approximately 02:35–09:05 and 14:00–18:05 with brief awakenings. Displayed seven-day average 7 h 34 min."
@@ -13,6 +13,28 @@
     "distance_km": 10.54
   },
   "meals": [
+    {
+      "meal_type": "breakfast",
+      "description": "100 g guava",
+      "calories": 61.0,
+      "protein_g": 2.0,
+      "carbs_g": 13.0,
+      "fat_g": 0.75,
+      "fiber_g": 4.6,
+      "is_estimated": false,
+      "foods": [
+        {
+          "food_name": "Thai pink guava",
+          "quantity": 100.0,
+          "unit": "g edible",
+          "calories": 61.0,
+          "protein_g": 2.0,
+          "carbs_g": 13.0,
+          "fat_g": 0.75,
+          "fiber_g": 4.6
+        }
+      ]
+    },
     {
       "meal_type": "lunch",
       "description": "Mixed rice with tofu, chicken, vegetables and two portions of mock meat",
@@ -179,23 +201,23 @@
     }
   ],
   "micros": {
-    "calcium_mg": 565.0,
-    "iron_mg": 12.4,
-    "zinc_mg": 12.2,
+    "calcium_mg": 583.0,
+    "iron_mg": 12.7,
+    "zinc_mg": 12.4,
     "b12_ug": 2.7,
-    "potassium_mg": 2450.0,
-    "sodium_mg": 4965.0,
-    "vitamin_c_mg": 65.0,
+    "potassium_mg": 2865.0,
+    "sodium_mg": 4967.0,
+    "vitamin_c_mg": 165.0,
     "vitamin_d_ug": 0.9,
     "omega3_g": 1.0,
-    "magnesium_mg": 245.0,
-    "vitamin_k_ug": 160.0,
-    "vitamin_e_mg": 7.0,
-    "vitamin_a_ug": 300.0,
-    "folate_ug": 250.0,
+    "magnesium_mg": 267.0,
+    "vitamin_k_ug": 162.6,
+    "vitamin_e_mg": 7.7,
+    "vitamin_a_ug": 331.0,
+    "folate_ug": 299.0,
     "selenium_ug": 109.0,
     "epa_dha_mg": 55.0,
-    "choline_mg": 378.0,
+    "choline_mg": 386.0,
     "iodine_ug": 55.0
   }
 }
