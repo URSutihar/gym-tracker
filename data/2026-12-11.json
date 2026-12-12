@@ -1,0 +1,386 @@
+{
+  "date": "2026-12-11",
+  "notes": "Noon scan: water mass 42.7 kg, fat-free body weight 59.0 kg. Apple Fitness: 28 flights, 2582 total kcal, 10 idle hours. Food estimates assume 250 g cooked rice at each meal and standard Chinese-stall side portions. Used usual 70 g cheesecake and single Portuguese egg tart references. Chicken size, oil, salted egg and oat coating drive dinner uncertainty; micronutrients estimated.",
+  "overall_rpe": 9.0,
+  "gym_minutes": 85,
+  "body_metrics": {
+    "weight_kg": 72.9,
+    "bmi": 23.3,
+    "body_fat_pct": 19.1,
+    "fat_mass_kg": 13.9,
+    "muscle_mass_kg": 55.8,
+    "skeletal_muscle_mass_kg": 31.2,
+    "body_water_pct": 58.6,
+    "bone_mineral_kg": 3.2,
+    "protein_mass_kg": 12.5,
+    "bmr_kcal": 1644.0,
+    "visceral_fat": 6,
+    "body_age": 19,
+    "waist_hip_ratio": 0.9
+  },
+  "sleep": {
+    "total_sleep_minutes": 261,
+    "notes": "Sleep chart approximately 06:35–11:05 with several brief awakenings. The separate bedtime highlight reads 22:14."
+  },
+  "activity": {
+    "move_calories": 700.0,
+    "exercise_minutes": 37,
+    "stand_hours": 13,
+    "steps": 14905,
+    "distance_km": 10.15
+  },
+  "workout": {
+    "duration_minutes": 85,
+    "notes": "Shoulders–forearms plus preacher hammer curls. Dumbbell weights per hand. Overhead Lu raises confirmed bilateral cable, weights per side. Preacher hammer curl confirmed 12.5 kg per arm for 12 reps on each of three sets. Face pull used a single stack: on 55 kg reps were clean but the cable began pulling the lifter forward, almost sliding.",
+    "exercises": [
+      {
+        "type": "lifting",
+        "name": "Lateral Raise",
+        "muscle_group": "shoulders",
+        "equipment": "dumbbell",
+        "pain_flag": false,
+        "sets": [
+          {
+            "set": 1,
+            "weight_kg": 7.5,
+            "reps": 12
+          },
+          {
+            "set": 2,
+            "weight_kg": 7.5,
+            "reps": 12
+          },
+          {
+            "set": 3,
+            "weight_kg": 7.5,
+            "reps": 12
+          }
+        ]
+      },
+      {
+        "type": "lifting",
+        "name": "Front Raise",
+        "muscle_group": "shoulders",
+        "equipment": "dumbbell",
+        "pain_flag": false,
+        "sets": [
+          {
+            "set": 1,
+            "weight_kg": 7.5,
+            "reps": 12
+          },
+          {
+            "set": 2,
+            "weight_kg": 7.5,
+            "reps": 12
+          },
+          {
+            "set": 3,
+            "weight_kg": 7.5,
+            "reps": 12
+          }
+        ]
+      },
+      {
+        "type": "lifting",
+        "name": "Face Pull",
+        "muscle_group": "rear delts",
+        "equipment": "cable",
+        "pain_flag": false,
+        "sets": [
+          {
+            "set": 1,
+            "weight_kg": 41.0,
+            "reps": 12
+          },
+          {
+            "set": 2,
+            "weight_kg": 50.0,
+            "reps": 12
+          },
+          {
+            "set": 3,
+            "weight_kg": 55.0,
+            "reps": 12
+          }
+        ]
+      },
+      {
+        "type": "lifting",
+        "name": "Lu Raise",
+        "muscle_group": "shoulders",
+        "equipment": "cable",
+        "pain_flag": false,
+        "sets": [
+          {
+            "set": 1,
+            "weight_kg": 9.0,
+            "reps": 12
+          },
+          {
+            "set": 2,
+            "weight_kg": 11.0,
+            "reps": 12
+          },
+          {
+            "set": 3,
+            "weight_kg": 14.0,
+            "reps": 12
+          }
+        ]
+      },
+      {
+        "type": "lifting",
+        "name": "Shrug",
+        "muscle_group": "traps",
+        "equipment": "dumbbell",
+        "pain_flag": false,
+        "sets": [
+          {
+            "set": 1,
+            "weight_kg": 20.0,
+            "reps": 12
+          },
+          {
+            "set": 2,
+            "weight_kg": 22.5,
+            "reps": 12
+          },
+          {
+            "set": 3,
+            "weight_kg": 25.0,
+            "reps": 12
+          }
+        ]
+      },
+      {
+        "type": "lifting",
+        "name": "Wrist Curl",
+        "muscle_group": "forearms",
+        "equipment": "dumbbell",
+        "pain_flag": false,
+        "sets": [
+          {
+            "set": 1,
+            "weight_kg": 10.0,
+            "reps": 12
+          },
+          {
+            "set": 2,
+            "weight_kg": 10.0,
+            "reps": 12
+          },
+          {
+            "set": 3,
+            "weight_kg": 12.5,
+            "reps": 12
+          }
+        ]
+      },
+      {
+        "type": "lifting",
+        "name": "Wrist Extension",
+        "muscle_group": "forearms",
+        "equipment": "dumbbell",
+        "pain_flag": false,
+        "sets": [
+          {
+            "set": 1,
+            "weight_kg": 10.0,
+            "reps": 12
+          },
+          {
+            "set": 2,
+            "weight_kg": 7.5,
+            "reps": 12
+          },
+          {
+            "set": 3,
+            "weight_kg": 7.5,
+            "reps": 12
+          }
+        ]
+      },
+      {
+        "type": "lifting",
+        "name": "Preacher Hammer Curl",
+        "muscle_group": "biceps",
+        "equipment": "dumbbell",
+        "pain_flag": false,
+        "sets": [
+          {
+            "set": 1,
+            "weight_kg": 12.5,
+            "reps": 12
+          },
+          {
+            "set": 2,
+            "weight_kg": 12.5,
+            "reps": 12
+          },
+          {
+            "set": 3,
+            "weight_kg": 12.5,
+            "reps": 12
+          }
+        ]
+      }
+    ]
+  },
+  "meals": [
+    {
+      "meal_type": "lunch",
+      "description": "Mixed rice with tofu, chicken, braised egg and vegetables, followed by a 70 g cheesecake",
+      "calories": 997.0,
+      "protein_g": 45.7,
+      "carbs_g": 108.3,
+      "fat_g": 41.4,
+      "fiber_g": 8.0,
+      "is_estimated": true,
+      "foods": [
+        {
+          "food_name": "White rice",
+          "quantity": 250.0,
+          "unit": "g cooked estimated",
+          "calories": 325.0,
+          "protein_g": 6.0,
+          "carbs_g": 71.3,
+          "fat_g": 0.8,
+          "fiber_g": 0.8
+        },
+        {
+          "food_name": "Stall tofu",
+          "quantity": 80.0,
+          "unit": "g estimated",
+          "calories": 95.0,
+          "protein_g": 7.0,
+          "carbs_g": 3.0,
+          "fat_g": 6.0,
+          "fiber_g": 1.0
+        },
+        {
+          "food_name": "Stall chicken",
+          "quantity": 90.0,
+          "unit": "g cooked estimated",
+          "calories": 190.0,
+          "protein_g": 20.0,
+          "carbs_g": 5.0,
+          "fat_g": 10.0,
+          "fiber_g": 0.2
+        },
+        {
+          "food_name": "Braised egg",
+          "quantity": 1.0,
+          "unit": "egg",
+          "calories": 85.0,
+          "protein_g": 6.5,
+          "carbs_g": 1.5,
+          "fat_g": 5.7,
+          "fiber_g": 0.0
+        },
+        {
+          "food_name": "Stir-fried vegetables",
+          "quantity": 80.0,
+          "unit": "g estimated",
+          "calories": 65.0,
+          "protein_g": 2.0,
+          "carbs_g": 6.0,
+          "fat_g": 4.0,
+          "fiber_g": 2.5
+        },
+        {
+          "food_name": "Cheesecake",
+          "quantity": 70.0,
+          "unit": "g",
+          "calories": 237.0,
+          "protein_g": 4.2,
+          "carbs_g": 21.5,
+          "fat_g": 14.9,
+          "fiber_g": 3.5
+        }
+      ]
+    },
+    {
+      "meal_type": "dinner",
+      "description": "Chinese stall rice, chili pork, chilled chicken in chili oil, salted egg and oats chicken, and one Portuguese tart",
+      "calories": 1335.0,
+      "protein_g": 64.5,
+      "carbs_g": 127.3,
+      "fat_g": 62.3,
+      "fiber_g": 3.6,
+      "is_estimated": true,
+      "foods": [
+        {
+          "food_name": "White rice",
+          "quantity": 250.0,
+          "unit": "g cooked estimated",
+          "calories": 325.0,
+          "protein_g": 6.0,
+          "carbs_g": 71.3,
+          "fat_g": 0.8,
+          "fiber_g": 0.8
+        },
+        {
+          "food_name": "Chilli pork stir-fry (one scoop)",
+          "quantity": 120.0,
+          "unit": "g",
+          "calories": 250.0,
+          "protein_g": 15.0,
+          "carbs_g": 8.0,
+          "fat_g": 18.0,
+          "fiber_g": 1.0
+        },
+        {
+          "food_name": "Chilled chicken in chili oil",
+          "quantity": 120.0,
+          "unit": "g served estimated, including oil",
+          "calories": 245.0,
+          "protein_g": 22.0,
+          "carbs_g": 3.0,
+          "fat_g": 16.0,
+          "fiber_g": 0.3
+        },
+        {
+          "food_name": "Salted egg and oats chicken",
+          "quantity": 120.0,
+          "unit": "g served estimated, including coating",
+          "calories": 310.0,
+          "protein_g": 18.0,
+          "carbs_g": 22.0,
+          "fat_g": 16.5,
+          "fiber_g": 1.0
+        },
+        {
+          "food_name": "Portuguese egg tart",
+          "quantity": 1.0,
+          "unit": "piece",
+          "calories": 205.0,
+          "protein_g": 3.5,
+          "carbs_g": 23.0,
+          "fat_g": 11.0,
+          "fiber_g": 0.5
+        }
+      ]
+    }
+  ],
+  "micros": {
+    "calcium_mg": 425.0,
+    "iron_mg": 10.8,
+    "zinc_mg": 11.5,
+    "b12_ug": 2.9,
+    "potassium_mg": 2000.0,
+    "sodium_mg": 3900.0,
+    "vitamin_c_mg": 32.0,
+    "vitamin_d_ug": 1.8,
+    "omega3_g": 0.85,
+    "magnesium_mg": 200.0,
+    "vitamin_k_ug": 75.0,
+    "vitamin_e_mg": 6.5,
+    "vitamin_a_ug": 370.0,
+    "folate_ug": 175.0,
+    "selenium_ug": 100.0,
+    "epa_dha_mg": 70.0,
+    "choline_mg": 435.0,
+    "iodine_ug": 62.0
+  }
+}
