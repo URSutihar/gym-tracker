@@ -1,0 +1,185 @@
+{
+  "date": "2026-12-12",
+  "notes": "Xiaomi 11:19: body water 42.3 kg, fat-free weight 58.7 kg. Apple Watch 8 flights, 10 idle hours, total 2500 kcal. Saigon Rolls Singapore menu confirms items but public serving weights/nutrition not found (https://www.foodpanda.sg/zh/restaurant/z20o/saigon-rolls-changi-city-point and https://changicitypoint.com.sg/store/saigon-rolls/). Bowl portions photo-estimated. Rolls assume 10 g dry wrapper, 40 g cooked vermicelli, 30 g vegetables and 38–40 g filling each. Vietnamese dip modelled as diluted sweet fish sauce, pesto as generic full-fat refrigerated pesto. All dips assumed eaten. USDA SR Legacy ingredient proxies for estimated macros and micros, including pancake/cheesecake proxies for unlabelled micros. Mr Bean pancake macros and sodium from https://www.mrbean.com.sg/products/custard/. Usual 70 g cheesecake label reused. Iodine unknown. Sodium especially uncertain. Rice fiber estimated from the usual cooked white rice reference.",
+  "body_metrics": {
+    "weight_kg": 72.6,
+    "bmi": 23.2,
+    "body_fat_pct": 19.1,
+    "fat_mass_kg": 13.9,
+    "muscle_mass_kg": 55.6,
+    "skeletal_muscle_mass_kg": 30.9,
+    "body_water_pct": 58.3,
+    "bone_mineral_kg": 3.1,
+    "protein_mass_kg": 12.6,
+    "bmr_kcal": 1638.0,
+    "visceral_fat": 7,
+    "body_age": 20,
+    "waist_hip_ratio": 0.8
+  },
+  "sleep": {
+    "total_sleep_minutes": 611,
+    "notes": "Approximately 22:10 on Dec 11 to 08:45 on Dec 12 with several brief awakenings. December average shown 7h35."
+  },
+  "activity": {
+    "move_calories": 640.0,
+    "exercise_minutes": 52,
+    "stand_hours": 13,
+    "steps": 15760,
+    "distance_km": 10.83
+  },
+  "meals": [
+    {
+      "meal_type": "lunch",
+      "description": "Saigon Rolls lemongrass chicken rice bowl, one Vietnamese sauce dip and Mr Bean custard pancake",
+      "calories": 975.7,
+      "protein_g": 50.7,
+      "carbs_g": 122.0,
+      "fat_g": 31.8,
+      "fiber_g": 3.0,
+      "is_estimated": true,
+      "foods": [
+        {
+          "food_name": "Cooked broken rice",
+          "quantity": 230.0,
+          "unit": "g estimated",
+          "calories": 299.0,
+          "protein_g": 5.5,
+          "carbs_g": 65.8,
+          "fat_g": 0.5,
+          "fiber_g": 0.7
+        },
+        {
+          "food_name": "Grilled lemongrass chicken with skin and marinade",
+          "quantity": 160.0,
+          "unit": "g cooked chicken estimated",
+          "calories": 384.2,
+          "protein_g": 37.4,
+          "carbs_g": 3.1,
+          "fat_g": 23.5,
+          "fiber_g": 0.0
+        },
+        {
+          "food_name": "Cucumber, tomato, lettuce and carrot/radish pickles",
+          "quantity": 125.0,
+          "unit": "g estimated",
+          "calories": 35.3,
+          "protein_g": 1.1,
+          "carbs_g": 8.2,
+          "fat_g": 0.2,
+          "fiber_g": 1.6
+        },
+        {
+          "food_name": "Crispy shallots and cooking oil",
+          "quantity": 1.0,
+          "unit": "topping estimated",
+          "calories": 58.8,
+          "protein_g": 0.2,
+          "carbs_g": 1.3,
+          "fat_g": 6.0,
+          "fiber_g": 0.3
+        },
+        {
+          "food_name": "Vietnamese dipping sauce",
+          "quantity": 1.0,
+          "unit": "small cup, 25 ml assumed",
+          "calories": 18.4,
+          "protein_g": 0.4,
+          "carbs_g": 4.3,
+          "fat_g": 0.0,
+          "fiber_g": 0.0
+        },
+        {
+          "food_name": "Mr Bean custard pancake",
+          "quantity": 1.0,
+          "unit": "127 g labelled serving",
+          "calories": 180.0,
+          "protein_g": 6.1,
+          "carbs_g": 39.3,
+          "fat_g": 1.6,
+          "fiber_g": 0.4
+        }
+      ]
+    },
+    {
+      "meal_type": "dinner",
+      "description": "Saigon Rolls summer rolls (one chicken, one avocado, one roasted mushroom), two pesto dips and usual 70 g cheesecake",
+      "calories": 855.4,
+      "protein_g": 23.8,
+      "carbs_g": 88.5,
+      "fat_g": 45.3,
+      "fiber_g": 10.6,
+      "is_estimated": true,
+      "foods": [
+        {
+          "food_name": "Lemongrass chicken rice paper roll",
+          "quantity": 1.0,
+          "unit": "roll estimated",
+          "calories": 179.1,
+          "protein_g": 10.5,
+          "carbs_g": 20.1,
+          "fat_g": 5.9,
+          "fiber_g": 1.1
+        },
+        {
+          "food_name": "Avocado rice paper roll",
+          "quantity": 1.0,
+          "unit": "roll estimated",
+          "calories": 150.4,
+          "protein_g": 2.4,
+          "carbs_g": 22.5,
+          "fat_g": 6.1,
+          "fiber_g": 3.8
+        },
+        {
+          "food_name": "Roasted mushroom rice paper roll",
+          "quantity": 1.0,
+          "unit": "roll estimated",
+          "calories": 121.7,
+          "protein_g": 2.8,
+          "carbs_g": 20.4,
+          "fat_g": 3.4,
+          "fiber_g": 1.5
+        },
+        {
+          "food_name": "Pesto dip",
+          "quantity": 2.0,
+          "unit": "cups, 20 g each assumed",
+          "calories": 167.2,
+          "protein_g": 3.9,
+          "carbs_g": 4.0,
+          "fat_g": 15.0,
+          "fiber_g": 0.7
+        },
+        {
+          "food_name": "Cookies and cream cheesecake",
+          "quantity": 70.0,
+          "unit": "g usual label",
+          "calories": 237.0,
+          "protein_g": 4.2,
+          "carbs_g": 21.5,
+          "fat_g": 14.9,
+          "fiber_g": 3.5
+        }
+      ]
+    }
+  ],
+  "micros": {
+    "calcium_mg": 454.9,
+    "iron_mg": 6.7,
+    "zinc_mg": 7.3,
+    "b12_ug": 1.3,
+    "potassium_mg": 1840.4,
+    "sodium_mg": 2216.0,
+    "vitamin_c_mg": 20.1,
+    "vitamin_d_ug": 0.8,
+    "omega3_g": 1.43,
+    "magnesium_mg": 192.4,
+    "vitamin_k_ug": 188.0,
+    "vitamin_e_mg": 6.0,
+    "vitamin_a_ug": 898.2,
+    "folate_ug": 156.8,
+    "selenium_ug": 82.7,
+    "epa_dha_mg": 31.0,
+    "choline_mg": 203.5
+  }
+}
