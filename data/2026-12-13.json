@@ -1,0 +1,275 @@
+{
+  "date": "2026-12-13",
+  "notes": "Xiaomi 11:12, body water 41.8 kg, fat-free weight 58.5 kg. Watch 2348 total kcal, 5 flights, 9 idle hours. Receipts: Stuff'd S$11.30, PastaMania S$8.00, coffee price unknown. Burrito uses one standard serving per listed component from https://www.stuffd.com/sg/nutrition/ including both add-ons and no nachos. Estimated coffee assumes 80 g milk, 35 g condensed milk, one yolk and 6 g sugar. Pasta sauce proxy 45 g heavy cream, 50 g milk and 5 g butter. Except for burrito sodium, micros are rough USDA SR Legacy ingredient proxy estimates; iodine unknown. Restaurant scoop sizes and recipes vary.",
+  "body_metrics": {
+    "weight_kg": 72.0,
+    "bmi": 23.0,
+    "body_fat_pct": 18.8,
+    "fat_mass_kg": 13.5,
+    "muscle_mass_kg": 55.4,
+    "skeletal_muscle_mass_kg": 30.5,
+    "body_water_pct": 58.1,
+    "bone_mineral_kg": 3.1,
+    "protein_mass_kg": 12.9,
+    "bmr_kcal": 1634.0,
+    "visceral_fat": 7,
+    "body_age": 20,
+    "waist_hip_ratio": 0.8
+  },
+  "sleep": {
+    "total_sleep_minutes": 478,
+    "notes": "One main block approximately 01:40 to 10:10 with brief awakenings; 7-day Apple Health average 7h19."
+  },
+  "activity": {
+    "move_calories": 679.0,
+    "exercise_minutes": 78,
+    "stand_hours": 13,
+    "steps": 15596,
+    "distance_km": 10.59
+  },
+  "meals": [
+    {
+      "meal_type": "lunch",
+      "description": "Stuff'd regular chicken burrito with listed receipt toppings, cheese and guacamole, plus Saigon Rolls egg cloud milk coffee",
+      "calories": 1431.8,
+      "protein_g": 49.2,
+      "carbs_g": 147.2,
+      "fat_g": 74.9,
+      "fiber_g": 17.0,
+      "is_estimated": true,
+      "foods": [
+        {
+          "food_name": "Regular burrito tortilla (12 inch)",
+          "quantity": 1.0,
+          "unit": "standard serving",
+          "calories": 249.6,
+          "protein_g": 6.6,
+          "carbs_g": 41.1,
+          "fat_g": 6.2,
+          "fiber_g": 2.5
+        },
+        {
+          "food_name": "Chicken",
+          "quantity": 1.0,
+          "unit": "standard serving",
+          "calories": 223.7,
+          "protein_g": 16.8,
+          "carbs_g": 6.8,
+          "fat_g": 14.3,
+          "fiber_g": 3.0
+        },
+        {
+          "food_name": "Guacamole",
+          "quantity": 1.0,
+          "unit": "standard serving",
+          "calories": 89.4,
+          "protein_g": 1.2,
+          "carbs_g": 5.4,
+          "fat_g": 7.9,
+          "fiber_g": 3.8
+        },
+        {
+          "food_name": "Tomato salsa",
+          "quantity": 1.0,
+          "unit": "standard serving",
+          "calories": 9.4,
+          "protein_g": 0.4,
+          "carbs_g": 2.1,
+          "fat_g": 0.1,
+          "fiber_g": 0.5
+        },
+        {
+          "food_name": "Iceberg lettuce",
+          "quantity": 1.0,
+          "unit": "standard serving",
+          "calories": 2.8,
+          "protein_g": 0.2,
+          "carbs_g": 0.6,
+          "fat_g": 0.0,
+          "fiber_g": 0.2
+        },
+        {
+          "food_name": "Mayonnaise",
+          "quantity": 1.0,
+          "unit": "standard serving",
+          "calories": 120.0,
+          "protein_g": 0.4,
+          "carbs_g": 3.6,
+          "fat_g": 11.6,
+          "fiber_g": 0.0
+        },
+        {
+          "food_name": "Habanero sauce",
+          "quantity": 1.0,
+          "unit": "standard serving",
+          "calories": 14.8,
+          "protein_g": 0.4,
+          "carbs_g": 3.3,
+          "fat_g": 0.1,
+          "fiber_g": 0.3
+        },
+        {
+          "food_name": "Cilantro rice",
+          "quantity": 1.0,
+          "unit": "standard serving",
+          "calories": 77.7,
+          "protein_g": 1.6,
+          "carbs_g": 11.7,
+          "fat_g": 2.9,
+          "fiber_g": 0.9
+        },
+        {
+          "food_name": "Sour cream",
+          "quantity": 1.0,
+          "unit": "standard serving",
+          "calories": 42.8,
+          "protein_g": 0.6,
+          "carbs_g": 0.8,
+          "fat_g": 4.2,
+          "fiber_g": 0.0
+        },
+        {
+          "food_name": "Adobo black beans",
+          "quantity": 1.0,
+          "unit": "standard serving",
+          "calories": 72.9,
+          "protein_g": 4.3,
+          "carbs_g": 13.4,
+          "fat_g": 0.9,
+          "fiber_g": 3.6
+        },
+        {
+          "food_name": "Couscous",
+          "quantity": 1.0,
+          "unit": "standard serving",
+          "calories": 68.0,
+          "protein_g": 1.9,
+          "carbs_g": 11.6,
+          "fat_g": 1.4,
+          "fiber_g": 0.4
+        },
+        {
+          "food_name": "Butter corn",
+          "quantity": 1.0,
+          "unit": "standard serving",
+          "calories": 76.2,
+          "protein_g": 1.6,
+          "carbs_g": 10.8,
+          "fat_g": 3.9,
+          "fiber_g": 1.1
+        },
+        {
+          "food_name": "Cheese",
+          "quantity": 1.0,
+          "unit": "standard serving",
+          "calories": 67.0,
+          "protein_g": 4.4,
+          "carbs_g": 0.6,
+          "fat_g": 5.2,
+          "fiber_g": 0.0
+        },
+        {
+          "food_name": "Mashed potatoes",
+          "quantity": 1.0,
+          "unit": "standard serving",
+          "calories": 76.8,
+          "protein_g": 0.7,
+          "carbs_g": 5.9,
+          "fat_g": 6.0,
+          "fiber_g": 0.7
+        },
+        {
+          "food_name": "Saigon Rolls Vietnamese egg cloud milk coffee",
+          "quantity": 1.0,
+          "unit": "cup estimated",
+          "calories": 240.7,
+          "protein_g": 8.1,
+          "carbs_g": 29.5,
+          "fat_g": 10.2,
+          "fiber_g": 0.0
+        }
+      ]
+    },
+    {
+      "meal_type": "dinner",
+      "description": "PastaMania regular cream spaghetti with chicken thigh, spinach and button mushroom",
+      "calories": 716.9,
+      "protein_g": 36.4,
+      "carbs_g": 74.0,
+      "fat_g": 30.2,
+      "fiber_g": 5.1,
+      "is_estimated": true,
+      "foods": [
+        {
+          "food_name": "Spaghetti",
+          "quantity": 220.0,
+          "unit": "g cooked estimated",
+          "calories": 347.6,
+          "protein_g": 12.8,
+          "carbs_g": 67.9,
+          "fat_g": 2.0,
+          "fiber_g": 4.0
+        },
+        {
+          "food_name": "Cream sauce",
+          "quantity": 100.0,
+          "unit": "g estimated",
+          "calories": 219.3,
+          "protein_g": 2.9,
+          "carbs_g": 3.7,
+          "fat_g": 21.9,
+          "fiber_g": 0.0
+        },
+        {
+          "food_name": "Chicken thigh",
+          "quantity": 75.0,
+          "unit": "g cooked estimated",
+          "calories": 134.2,
+          "protein_g": 18.6,
+          "carbs_g": 0.0,
+          "fat_g": 6.1,
+          "fiber_g": 0.0
+        },
+        {
+          "food_name": "Spinach",
+          "quantity": 35.0,
+          "unit": "g cooked estimated",
+          "calories": 8.1,
+          "protein_g": 1.0,
+          "carbs_g": 1.3,
+          "fat_g": 0.1,
+          "fiber_g": 0.8
+        },
+        {
+          "food_name": "Button mushroom",
+          "quantity": 35.0,
+          "unit": "g estimated",
+          "calories": 7.7,
+          "protein_g": 1.1,
+          "carbs_g": 1.1,
+          "fat_g": 0.1,
+          "fiber_g": 0.3
+        }
+      ]
+    }
+  ],
+  "micros": {
+    "calcium_mg": 711.4,
+    "iron_mg": 9.9,
+    "zinc_mg": 8.8,
+    "b12_ug": 2.0,
+    "potassium_mg": 2256.7,
+    "sodium_mg": 3743.5,
+    "vitamin_c_mg": 18.7,
+    "vitamin_d_ug": 2.5,
+    "omega3_g": 1.31,
+    "magnesium_mg": 254.7,
+    "vitamin_k_ug": 236.3,
+    "vitamin_e_mg": 6.2,
+    "vitamin_a_ug": 686.3,
+    "folate_ug": 371.1,
+    "selenium_ug": 162.5,
+    "epa_dha_mg": 44.0,
+    "choline_mg": 408.9
+  }
+}
