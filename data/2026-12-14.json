@@ -1,6 +1,6 @@
 {
   "date": "2026-12-14",
-  "notes": "Scale 11:34; body water 41.6 kg, fat-free mass 58.4 kg. Watch total 2727 kcal, 95 flights, 11 idle hours. User confirmed rice only from vegetarian stall and drumlets weighed raw. Stall portions estimated from Dec 4/7/11, including one mock-meat scoop. Drumlets use prior 69.9% edible yield and USDA raw wing meat-and-skin. Spinach and mushrooms assumed pre-cooking weight. Salt ~1 g assumed. Pasar 50 g egg label from FairPrice image 13190645_LXL1_20220714.jpg: per egg 65 kcal, 6.2 g protein, 1.3 g carbs, 3.9 g fat, 0.4 g fibre, 10 mg total omega-3, 2.3 mg vitamin E, 71 mg sodium. EPA+DHA estimate excludes unknown egg fraction (0–20 mg for both). Milk assumed 1.03 g/ml. Origins organic chia energy from Fitia (124 kcal/24 g), macros and fibre scaled from tracker chia proxy. Mango cheesecake per 70 g cup: 233 kcal, fat 14 g (8.2 g saturated, 0 g trans), carbs 23.8 g (13.7 g sugars), protein 3 g, fibre 0.5 g, cholesterol 32 mg, sodium 134 mg. Other micros approximate USDA proxies, iodine estimated from three eggs, milk and home iodized salt.",
+  "notes": "Scale 11:34; body water 41.6 kg, fat-free mass 58.4 kg. Watch total 2727 kcal, 95 flights, 11 idle hours. User confirmed rice only from vegetarian stall and drumlets weighed raw. Stall portions estimated from Dec 4/7/11, including one mock-meat scoop. Drumlets use prior 69.9% edible yield and USDA raw wing meat-and-skin. Spinach and mushrooms assumed pre-cooking weight. Salt ~1 g assumed. Pasar label from user carton: per egg 61 kcal, 6.4 g protein, 0.8 g carbohydrate, 3.6 g fat, 0.3 g fibre, 0.2 g total omega-3 including 0.1 g ALA and 0.1 g EPA+DHA, 3.3 mg vitamin E, 71 mg sodium. Milk assumed 1.03 g/ml. Origins organic chia energy from Fitia (124 kcal/24 g), macros and fibre scaled from tracker chia proxy. Mango cheesecake per 70 g cup: 233 kcal, fat 14 g (8.2 g saturated, 0 g trans), carbs 23.8 g (13.7 g sugars), protein 3 g, fibre 0.5 g, cholesterol 32 mg, sodium 134 mg. Other micros approximate USDA proxies, iodine estimated from three eggs, milk and home iodized salt.",
   "overall_rpe": 8.0,
   "gym_minutes": 45,
   "body_metrics": {
@@ -205,22 +205,22 @@
     {
       "meal_type": "breakfast",
       "description": "Boiled Pasar omega-3 eggs, Meiji multivitamin milk with Origins organic chia, Thai pink guava",
-      "calories": 389.5,
-      "protein_g": 26.2,
-      "carbs_g": 40.7,
-      "fat_g": 15.4,
-      "fiber_g": 13.7,
+      "calories": 381.5,
+      "protein_g": 26.6,
+      "carbs_g": 39.7,
+      "fat_g": 14.8,
+      "fiber_g": 13.5,
       "is_estimated": true,
       "foods": [
         {
           "food_name": "Pasar omega-3 eggs, boiled",
           "quantity": 2.0,
           "unit": "eggs (50 g edible each)",
-          "calories": 130.0,
-          "protein_g": 12.4,
-          "carbs_g": 2.6,
-          "fat_g": 7.8,
-          "fiber_g": 0.8
+          "calories": 122.0,
+          "protein_g": 12.8,
+          "carbs_g": 1.6,
+          "fat_g": 7.2,
+          "fiber_g": 0.6
         },
         {
           "food_name": "Meiji multivitamin milk",
@@ -418,14 +418,14 @@
     "sodium_mg": 2520.6,
     "vitamin_c_mg": 192.4,
     "vitamin_d_ug": 28.3,
-    "omega3_g": 2.73,
+    "omega3_g": 3.11,
     "magnesium_mg": 332.7,
     "vitamin_k_ug": 478.3,
-    "vitamin_e_mg": 20.0,
+    "vitamin_e_mg": 22.0,
     "vitamin_a_ug": 1155.6,
     "folate_ug": 708.9,
     "selenium_ug": 159.2,
-    "epa_dha_mg": 71.0,
+    "epa_dha_mg": 271.0,
     "choline_mg": 964.3,
     "iodine_ug": 200.0
   }
