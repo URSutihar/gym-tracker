@@ -1,6 +1,6 @@
 {
   "date": "2026-12-14",
-  "notes": "Scale 11:34; body water 41.6 kg, fat-free mass 58.4 kg. Watch total 2727 kcal, 95 flights, 11 idle hours. User confirmed rice only from vegetarian stall and drumlets weighed raw. Stall portions estimated from Dec 4/7/11, including one mock-meat scoop. Drumlets use prior 69.9% edible yield and USDA raw wing meat-and-skin. Spinach and mushrooms assumed pre-cooking weight. Salt ~1 g assumed. Pasar label from user carton: per egg 61 kcal, 6.4 g protein, 0.8 g carbohydrate, 3.6 g fat, 0.3 g fibre, 0.2 g total omega-3 including 0.1 g ALA and 0.1 g EPA+DHA, 3.3 mg vitamin E, 71 mg sodium. Milk assumed 1.03 g/ml. Origins organic chia energy from Fitia (124 kcal/24 g), macros and fibre scaled from tracker chia proxy. Mango cheesecake per 70 g cup: 233 kcal, fat 14 g (8.2 g saturated, 0 g trans), carbs 23.8 g (13.7 g sugars), protein 3 g, fibre 0.5 g, cholesterol 32 mg, sodium 134 mg. Other micros approximate USDA proxies, iodine estimated from three eggs, milk and home iodized salt.",
+  "notes": "Scale 11:34; body water 41.6 kg, fat-free mass 58.4 kg. Watch total 2727 kcal, 95 flights, 11 idle hours. User confirmed rice only from vegetarian stall and drumlets weighed raw. Stall portions estimated from Dec 4/7/11, including one mock-meat scoop. Drumlets use prior 69.9% edible yield and USDA raw wing meat-and-skin. Spinach and mushrooms assumed pre-cooking weight. Salt ~1 g assumed. Pasar label from user carton: per egg 61 kcal, 6.4 g protein, 0.8 g carbohydrate, 3.6 g fat, 0.3 g fibre, 0.2 g total omega-3 including 0.1 g ALA and 0.1 g EPA+DHA, 3.3 mg vitamin E, 71 mg sodium. Milk assumed 1.03 g/ml. Origins chia from the 10 g label serving (1 mg sodium). Maggi tandoori paste scaled from its per-100 g label to 11 g (491.8 mg sodium, 0.72 g saturated fat, 1.39 g sugars); paste fibre estimated. Mango cheesecake per 70 g cup: 233 kcal, fat 14 g (8.2 g saturated, 0 g trans), carbs 23.8 g (13.7 g sugars), protein 3 g, fibre 0.5 g, cholesterol 32 mg, sodium 134 mg. Other micros approximate USDA proxies, iodine estimated from three eggs, milk and home iodized salt.",
   "overall_rpe": 8.0,
   "gym_minutes": 45,
   "body_metrics": {
@@ -205,10 +205,10 @@
     {
       "meal_type": "breakfast",
       "description": "Boiled Pasar omega-3 eggs, Meiji multivitamin milk with Origins organic chia, Thai pink guava",
-      "calories": 381.5,
+      "calories": 375.8,
       "protein_g": 26.6,
-      "carbs_g": 39.7,
-      "fat_g": 14.8,
+      "carbs_g": 38.7,
+      "fat_g": 13.9,
       "fiber_g": 13.5,
       "is_estimated": true,
       "foods": [
@@ -236,10 +236,10 @@
           "food_name": "Origins organic chia seeds",
           "quantity": 10.0,
           "unit": "g dry",
-          "calories": 51.7,
+          "calories": 46.0,
           "protein_g": 1.6,
-          "carbs_g": 6.0,
-          "fat_g": 3.1,
+          "carbs_g": 5.0,
+          "fat_g": 2.2,
           "fiber_g": 4.8
         },
         {
@@ -319,10 +319,10 @@
     {
       "meal_type": "dinner",
       "description": "Tandoori skin-on chicken drumlets, spinach, maitake, shelled edamame, olive oil, seasonings and mango cheesecake",
-      "calories": 763.3,
-      "protein_g": 46.5,
-      "carbs_g": 38.0,
-      "fat_g": 47.8,
+      "calories": 785.4,
+      "protein_g": 46.9,
+      "carbs_g": 40.4,
+      "fat_g": 49.2,
       "fiber_g": 7.2,
       "is_estimated": true,
       "foods": [
@@ -337,13 +337,13 @@
           "fiber_g": 0.0
         },
         {
-          "food_name": "Tandoori paste",
+          "food_name": "Maggi tandoori paste",
           "quantity": 11.0,
           "unit": "g",
-          "calories": 10.2,
-          "protein_g": 0.3,
-          "carbs_g": 0.7,
-          "fat_g": 0.5,
+          "calories": 32.3,
+          "protein_g": 0.7,
+          "carbs_g": 3.1,
+          "fat_g": 1.9,
           "fiber_g": 0.1
         },
         {
@@ -415,7 +415,7 @@
     "zinc_mg": 15.2,
     "b12_ug": 6.0,
     "potassium_mg": 2970.8,
-    "sodium_mg": 2520.6,
+    "sodium_mg": 2771.8,
     "vitamin_c_mg": 192.4,
     "vitamin_d_ug": 28.3,
     "omega3_g": 3.11,

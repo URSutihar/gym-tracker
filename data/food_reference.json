@@ -732,6 +732,34 @@
       "fiber_g": 0.5,
       "confirmed": "2026-12-14",
       "notes": "User-supplied package label, 9556891003039. Per cup: 13.7 g sugars, 8.2 g saturated fat, 0 g trans fat, 32 mg cholesterol and 134 mg sodium."
+    },
+    {
+      "name": "Origins Organic Chia Seeds",
+      "aliases": [
+        "Origin's Organic chia seeds",
+        "Origins chia"
+      ],
+      "serving": "10 g dry (1 tablespoon)",
+      "calories": 46,
+      "protein_g": 1.6,
+      "carbs_g": 5.0,
+      "fat_g": 2.2,
+      "fiber_g": 4.8,
+      "confirmed": "2026-12-15",
+      "notes": "User's 250 g pack, barcode 8888030306574. Per serving: sodium 1 mg, saturated fat 0.5 g, trans fat 0 g, sugars 0 g, cholesterol 0 mg. Per 100 g: 464 kcal, 15.6 g protein, 50.4 g carbohydrate, 22.2 g fat, 47.9 g fibre, 14 mg sodium, 5.2 g saturated fat and 0.1 g trans fat. Omega-3 is estimated separately."
+    },
+    {
+      "name": "Maggi tandoori paste",
+      "aliases": [
+        "Maggi tandoori marinade"
+      ],
+      "serving": "100 g paste",
+      "calories": 294,
+      "protein_g": 6.7,
+      "carbs_g": 28.6,
+      "fat_g": 17.0,
+      "confirmed": "2026-12-15",
+      "notes": "User's pack. Per 100 g: 4471 mg sodium, 6.5 g saturated fat, 12.6 g sugars. Package serving 8.3 g. Fibre unlisted."
     }
   ]
 }
