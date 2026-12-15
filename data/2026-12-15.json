@@ -1,0 +1,195 @@
+{
+  "date": "2026-12-15",
+  "notes": "Finals week. Prioritising activity during disrupted sleep, meals and training. Watch shows 10 flights and 8 idle hours. Both dinners recorded as reported. Assumed usual Meiji milk (1.03 g/ml), Origins chia, pink guava, one 70 g Aikit mango cheesecake and two boiled Pasar omega-3 eggs. Roast chicken rice and extra meat estimated from Sep 21 and Oct 18. No separate soup counted. Kuanzhai portions estimated from Dec 3 rice and three sides, using mapo tofu as a proxy for braised tofu with minced pork. Micros use labels and USDA SR Legacy ingredient estimates. Sodium includes rough seasoning allowances of 950 mg for chicken rice and 480/450/380 mg for the three Kuanzhai sides. Iodine estimated from eggs and milk. No weigh-in or structured workout supplied.",
+  "sleep": {
+    "total_sleep_minutes": 248,
+    "notes": "Apple Health Dec 15 total 6h26 minus the 2h18 evening block logged Dec 14. Remaining sleep approximately 06:30–10:55 with several brief wakes."
+  },
+  "activity": {
+    "move_calories": 642.0,
+    "exercise_minutes": 48,
+    "stand_hours": 15,
+    "steps": 15252,
+    "distance_km": 10.17
+  },
+  "meals": [
+    {
+      "meal_type": "breakfast",
+      "description": "Meiji multivitamin milk with Origins chia seeds and Thai pink guava",
+      "calories": 306.1,
+      "protein_g": 18.2,
+      "carbs_g": 39.9,
+      "fat_g": 9.1,
+      "fiber_g": 13.7,
+      "is_estimated": false,
+      "foods": [
+        {
+          "food_name": "Meiji multivitamin milk",
+          "quantity": 360.0,
+          "unit": "g (~350 ml)",
+          "calories": 160.8,
+          "protein_g": 13.3,
+          "carbs_g": 16.1,
+          "fat_g": 4.9,
+          "fiber_g": 0.7
+        },
+        {
+          "food_name": "Origins Organic Chia Seeds",
+          "quantity": 15.0,
+          "unit": "g dry",
+          "calories": 69.0,
+          "protein_g": 2.4,
+          "carbs_g": 7.5,
+          "fat_g": 3.3,
+          "fiber_g": 7.2
+        },
+        {
+          "food_name": "Thai pink guava",
+          "quantity": 125.0,
+          "unit": "g edible",
+          "calories": 76.3,
+          "protein_g": 2.5,
+          "carbs_g": 16.3,
+          "fat_g": 0.9,
+          "fiber_g": 5.8
+        }
+      ]
+    },
+    {
+      "meal_type": "dinner",
+      "description": "Roasted chicken rice with extra meat",
+      "calories": 840.0,
+      "protein_g": 54.0,
+      "carbs_g": 81.0,
+      "fat_g": 28.0,
+      "fiber_g": 1.0,
+      "is_estimated": true,
+      "foods": [
+        {
+          "food_name": "Roasted chicken rice",
+          "quantity": 1.0,
+          "unit": "plate",
+          "calories": 640.0,
+          "protein_g": 32.0,
+          "carbs_g": 81.0,
+          "fat_g": 16.0,
+          "fiber_g": 1.0
+        },
+        {
+          "food_name": "Extra roasted chicken",
+          "quantity": 100.0,
+          "unit": "g edible estimated",
+          "calories": 200.0,
+          "protein_g": 22.0,
+          "carbs_g": 0.0,
+          "fat_g": 12.0,
+          "fiber_g": 0.0
+        }
+      ]
+    },
+    {
+      "meal_type": "dinner",
+      "description": "Kuanzhai rice, Sichuan chicken, chilli pork and braised tofu with minced pork",
+      "calories": 842.5,
+      "protein_g": 36.5,
+      "carbs_g": 93.3,
+      "fat_g": 34.8,
+      "fiber_g": 2.6,
+      "is_estimated": true,
+      "foods": [
+        {
+          "food_name": "White rice",
+          "quantity": 250.0,
+          "unit": "g cooked estimated",
+          "calories": 325.0,
+          "protein_g": 6.0,
+          "carbs_g": 71.3,
+          "fat_g": 0.8,
+          "fiber_g": 0.8
+        },
+        {
+          "food_name": "Sichuan chicken",
+          "quantity": 90.0,
+          "unit": "g cooked estimated",
+          "calories": 260.0,
+          "protein_g": 15.0,
+          "carbs_g": 14.0,
+          "fat_g": 16.0,
+          "fiber_g": 0.5
+        },
+        {
+          "food_name": "Chilli pork",
+          "quantity": 75.0,
+          "unit": "g cooked estimated",
+          "calories": 157.5,
+          "protein_g": 9.5,
+          "carbs_g": 5.0,
+          "fat_g": 11.0,
+          "fiber_g": 0.8
+        },
+        {
+          "food_name": "Braised tofu with minced pork",
+          "quantity": 75.0,
+          "unit": "g cooked estimated",
+          "calories": 100.0,
+          "protein_g": 6.0,
+          "carbs_g": 3.0,
+          "fat_g": 7.0,
+          "fiber_g": 0.5
+        }
+      ]
+    },
+    {
+      "meal_type": "snacks",
+      "description": "Mango cheesecake and two eggs",
+      "calories": 355.0,
+      "protein_g": 15.8,
+      "carbs_g": 25.4,
+      "fat_g": 21.2,
+      "fiber_g": 1.1,
+      "is_estimated": false,
+      "foods": [
+        {
+          "food_name": "Aikit mango cheesecake",
+          "quantity": 70.0,
+          "unit": "g (1 cup)",
+          "calories": 233.0,
+          "protein_g": 3.0,
+          "carbs_g": 23.8,
+          "fat_g": 14.0,
+          "fiber_g": 0.5
+        },
+        {
+          "food_name": "Pasar omega-3 eggs",
+          "quantity": 2.0,
+          "unit": "eggs, assumed boiled",
+          "calories": 122.0,
+          "protein_g": 12.8,
+          "carbs_g": 1.6,
+          "fat_g": 7.2,
+          "fiber_g": 0.6
+        }
+      ]
+    }
+  ],
+  "micros": {
+    "calcium_mg": 1163.1,
+    "iron_mg": 16.3,
+    "zinc_mg": 18.7,
+    "b12_ug": 4.8,
+    "potassium_mg": 2402.4,
+    "sodium_mg": 2982.1,
+    "vitamin_c_mg": 150.8,
+    "vitamin_d_ug": 7.1,
+    "omega3_g": 4.73,
+    "magnesium_mg": 297.1,
+    "vitamin_k_ug": 99.1,
+    "vitamin_e_mg": 19.7,
+    "vitamin_a_ug": 817.6,
+    "folate_ug": 330.1,
+    "selenium_ug": 169.6,
+    "epa_dha_mg": 307.0,
+    "choline_mg": 635.7,
+    "iodine_ug": 184.0
+  }
+}
