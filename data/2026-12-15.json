@@ -1,6 +1,6 @@
 {
   "date": "2026-12-15",
-  "notes": "Finals week. Prioritising activity during disrupted sleep, meals and training. Watch shows 10 flights and 8 idle hours. Both dinners recorded as reported. Assumed usual Meiji milk (1.03 g/ml), Origins chia, pink guava, one 70 g Aikit mango cheesecake and two boiled Pasar omega-3 eggs. Roast chicken rice and extra meat estimated from Sep 21 and Oct 18. No separate soup counted. Kuanzhai portions estimated from Dec 3 rice and three sides, using mapo tofu as a proxy for braised tofu with minced pork. Micros use labels and USDA SR Legacy ingredient estimates. Sodium includes rough seasoning allowances of 950 mg for chicken rice and 480/450/380 mg for the three Kuanzhai sides. Iodine estimated from eggs and milk. No weigh-in or structured workout supplied.",
+  "notes": "Finals week. Prioritising activity during disrupted sleep, meals and training. Watch shows 10 flights and 8 idle hours. Roasted chicken rice was lunch and Kuanzhai was dinner. Assumed usual Meiji milk (1.03 g/ml), Origins chia, pink guava, one 70 g Aikit mango cheesecake and two boiled Pasar omega-3 eggs. Roast chicken rice and extra meat estimated from Sep 21 and Oct 18. No separate soup counted. Kuanzhai portions estimated from Dec 3 rice and three sides, using mapo tofu as a proxy for braised tofu with minced pork. Micros use labels and USDA SR Legacy ingredient estimates. Sodium includes rough seasoning allowances of 950 mg for chicken rice and 480/450/380 mg for the three Kuanzhai sides. Iodine estimated from eggs and milk. No weigh-in or structured workout supplied.",
   "sleep": {
     "total_sleep_minutes": 248,
     "notes": "Apple Health Dec 15 total 6h26 minus the 2h18 evening block logged Dec 14. Remaining sleep approximately 06:30–10:55 with several brief wakes."
@@ -56,7 +56,7 @@
       ]
     },
     {
-      "meal_type": "dinner",
+      "meal_type": "lunch",
       "description": "Roasted chicken rice with extra meat",
       "calories": 840.0,
       "protein_g": 54.0,
