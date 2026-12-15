@@ -760,6 +760,20 @@
       "fat_g": 17.0,
       "confirmed": "2026-12-15",
       "notes": "User's pack. Per 100 g: 4471 mg sodium, 6.5 g saturated fat, 12.6 g sugars. Package serving 8.3 g. Fibre unlisted."
+    },
+    {
+      "name": "Nestlé bottled milk coffee (blue bottle)",
+      "aliases": [
+        "Nestle blue bottle coffee 280 ml"
+      ],
+      "serving": "1 bottle (280 ml)",
+      "calories": 167,
+      "protein_g": 7.6,
+      "carbs_g": 25.2,
+      "fat_g": 3.6,
+      "fiber_g": 1.4,
+      "confirmed": "2026-12-16",
+      "notes": "User label for Dec 15. Per bottle: 269 mg sodium, 22.4 g sugars (11.2 g sucrose and 11.2 g lactose), 2.5 g saturated fat, 1.1 g monounsaturated fat, 0 g polyunsaturated and trans fat, 15.4 mg cholesterol. Flavour unspecified."
     }
   ]
 }
