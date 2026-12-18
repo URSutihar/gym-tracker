@@ -1,0 +1,201 @@
+{
+  "date": "2026-12-17",
+  "notes": "Finals finished. Apple Fitness 14 flights, 10 idle hours. No weigh-in or structured workout reported. KL noodles use Dec 9 double pork portions, four cheese tofu instead of two and no extra chilli paste. User finished the burger, fries and shake including cheesecake, except the frosted rim (graham crumbs excluded too). Black Tap Singapore menu confirms components, no nutrition figures found. Unbreaded ground chicken assumed. Shake base adapted from the Black Tap Cotton Candy recipe using 255 g vanilla ice cream, 90 g whole milk and 57 g sweetened strawberry puree. Toppings estimated at 115 g cheesecake, 30 g whipped cream and 20 g strawberry. Dinner calories and macros and daily micros estimated with USDA SR Legacy proxies. Assumed 18 g soy sauce and 7 g soybean oil at lunch, 300 mg extra patty seasoning sodium. Cheese tofu micros proxy uses 50 g surimi and 12 g cheese, 450 mg sodium per 100 g from comparable Haton product. EPA+DHA highly uncertain. Iodine estimated from milk and ice cream using USDA iodine data plus ~25 µg for other ingredients. Portion scenarios for dinner alone ~1880–2880 kcal. Sources https://blacktap.com/restaurant-menu/singapore/ and https://blacktap.com/wp-content/uploads/2020/04/BT-Recipe-Cotton-Candy-Shake.pdf",
+  "sleep": {
+    "total_sleep_minutes": 248,
+    "notes": "Apple Health Dec 17 shows a single sleep window approximately 02:50–07:12 with brief wakes around 03:35, 06:05 and 07:00. Used the 4h08 asleep total. Separate bedtime highlight shows 00:25."
+  },
+  "activity": {
+    "move_calories": 737.0,
+    "exercise_minutes": 32,
+    "stand_hours": 14,
+    "steps": 15843,
+    "distance_km": 10.43
+  },
+  "meals": [
+    {
+      "meal_type": "lunch",
+      "description": "KL handmade noodles with minced pork, one extra pork portion and four cheese tofu pieces",
+      "calories": 1070.0,
+      "protein_g": 62.0,
+      "carbs_g": 94.0,
+      "fat_g": 49.6,
+      "fiber_g": 3.6,
+      "is_estimated": true,
+      "foods": [
+        {
+          "food_name": "Handmade wheat noodles",
+          "quantity": 250.0,
+          "unit": "g cooked assumed",
+          "calories": 350.0,
+          "protein_g": 11.0,
+          "carbs_g": 70.0,
+          "fat_g": 3.0,
+          "fiber_g": 2.0
+        },
+        {
+          "food_name": "Minced pork",
+          "quantity": 160.0,
+          "unit": "g cooked estimated (usual portion plus one extra)",
+          "calories": 400.0,
+          "protein_g": 40.0,
+          "carbs_g": 0.0,
+          "fat_g": 26.6,
+          "fiber_g": 0.0
+        },
+        {
+          "food_name": "Noodle sauce, oil and garnish",
+          "quantity": 1.0,
+          "unit": "portion assumed",
+          "calories": 100.0,
+          "protein_g": 1.0,
+          "carbs_g": 8.0,
+          "fat_g": 7.0,
+          "fiber_g": 1.0
+        },
+        {
+          "food_name": "Cheese tofu",
+          "quantity": 4.0,
+          "unit": "pieces (~100 g total)",
+          "calories": 220.0,
+          "protein_g": 10.0,
+          "carbs_g": 16.0,
+          "fat_g": 13.0,
+          "fiber_g": 0.6
+        }
+      ]
+    },
+    {
+      "meal_type": "dinner",
+      "description": "Black Tap Singapore All-American with a thick chicken patty in place of beef, fries and pickle. Full New Yorker strawberry cheesecake CrazyShake except the frosted rim and crumbs.",
+      "calories": 2333.7,
+      "protein_g": 77.8,
+      "carbs_g": 227.5,
+      "fat_g": 125.8,
+      "fiber_g": 12.4,
+      "is_estimated": true,
+      "foods": [
+        {
+          "food_name": "Burger bun",
+          "quantity": 80.0,
+          "unit": "g estimated",
+          "calories": 223.2,
+          "protein_g": 7.8,
+          "carbs_g": 40.1,
+          "fat_g": 3.1,
+          "fiber_g": 1.4
+        },
+        {
+          "food_name": "Thick chicken patty (replaces beef)",
+          "quantity": 170.0,
+          "unit": "g cooked, unbreaded assumed",
+          "calories": 321.3,
+          "protein_g": 39.6,
+          "carbs_g": 0.0,
+          "fat_g": 18.6,
+          "fiber_g": 0.0
+        },
+        {
+          "food_name": "American cheese",
+          "quantity": 25.0,
+          "unit": "g estimated",
+          "calories": 92.8,
+          "protein_g": 4.5,
+          "carbs_g": 0.9,
+          "fat_g": 7.9,
+          "fiber_g": 0.0
+        },
+        {
+          "food_name": "Special sauce",
+          "quantity": 25.0,
+          "unit": "g estimated",
+          "calories": 94.8,
+          "protein_g": 0.3,
+          "carbs_g": 3.7,
+          "fat_g": 8.8,
+          "fiber_g": 0.2
+        },
+        {
+          "food_name": "Lettuce and tomato",
+          "quantity": 45.0,
+          "unit": "g estimated",
+          "calories": 7.5,
+          "protein_g": 0.4,
+          "carbs_g": 1.6,
+          "fat_g": 0.1,
+          "fiber_g": 0.5
+        },
+        {
+          "food_name": "Dill pickle",
+          "quantity": 40.0,
+          "unit": "g estimated",
+          "calories": 4.8,
+          "protein_g": 0.2,
+          "carbs_g": 1.0,
+          "fat_g": 0.1,
+          "fiber_g": 0.4
+        },
+        {
+          "food_name": "French fries",
+          "quantity": 160.0,
+          "unit": "g estimated",
+          "calories": 499.2,
+          "protein_g": 5.5,
+          "carbs_g": 66.3,
+          "fat_g": 23.6,
+          "fiber_g": 6.1
+        },
+        {
+          "food_name": "The New Yorker strawberry shake base",
+          "quantity": 1.0,
+          "unit": "full shake, estimated",
+          "calories": 637.5,
+          "protein_g": 12.1,
+          "carbs_g": 79.3,
+          "fat_g": 31.0,
+          "fiber_g": 2.9
+        },
+        {
+          "food_name": "Strawberry cheesecake slice on shake",
+          "quantity": 115.0,
+          "unit": "g estimated",
+          "calories": 369.1,
+          "protein_g": 6.3,
+          "carbs_g": 29.3,
+          "fat_g": 25.9,
+          "fiber_g": 0.5
+        },
+        {
+          "food_name": "Whipped cream and fresh strawberry",
+          "quantity": 50.0,
+          "unit": "g estimated",
+          "calories": 83.5,
+          "protein_g": 1.1,
+          "carbs_g": 5.3,
+          "fat_g": 6.7,
+          "fiber_g": 0.4
+        }
+      ]
+    }
+  ],
+  "micros": {
+    "calcium_mg": 1173.9,
+    "iron_mg": 11.7,
+    "zinc_mg": 15.4,
+    "b12_ug": 4.9,
+    "potassium_mg": 4100.9,
+    "sodium_mg": 4453.9,
+    "vitamin_c_mg": 54.4,
+    "vitamin_d_ug": 3.4,
+    "omega3_g": 3.44,
+    "magnesium_mg": 328.2,
+    "vitamin_k_ug": 98.2,
+    "vitamin_e_mg": 8.3,
+    "vitamin_a_ug": 738.5,
+    "folate_ug": 230.8,
+    "selenium_ug": 207.0,
+    "epa_dha_mg": 285.0,
+    "choline_mg": 491.7,
+    "iodine_ug": 155.0
+  }
+}
